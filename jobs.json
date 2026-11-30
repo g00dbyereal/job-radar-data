@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -306,6 +306,25 @@
    "url": "https://freehire.me/jobs/german-customer-support-specialist-for-a-healthcare-innovation-company-remote-in-greece-foundever-na3rtv7d"
   },
   {
+   "id": "freehire-enterprise-csm-german-saas-remote",
+   "active": true,
+   "company": "Employer not named (SaaS / AI automation partner of a recruiter)",
+   "firstSeen": "2026-11-30",
+   "kind": "In-house",
+   "langs": "German C2, English C1",
+   "level": "Specialist",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Fully remote, Monday to Friday, looking after enterprise clients in German and English, so it uses your account-management and leadership skills rather than phones all day. Honest flags: they want about 5 years of SaaS account management, it is a 12-month parental-leave cover starting 4 January 2027 (extension possible), and the €35,000/year works out to roughly €2,500/month if paid over 14 salaries.",
+   "payMin": 2500,
+   "posted": "2026-11-25",
+   "salary": "€35,000 gross/year",
+   "setup": "Fully remote",
+   "source": "kariera.gr (via freehire.me)",
+   "title": "Enterprise Client Success Manager SaaS (m/f/d) – German Speaking",
+   "url": "https://freehire.me/jobs/enterprise-client-success-manager-saas-m-f-d-german-speaking-kariera-gr-x6qkreel"
+  },
+  {
    "id": "ignite-german-support-remote",
    "active": true,
    "company": "Ignite",
@@ -554,7 +573,7 @@
   },
   {
    "id": "jobfind-irepair-customer-service-serres",
-   "active": true,
+   "active": false,
    "company": "iRepair",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -668,7 +687,7 @@
   },
   {
    "id": "jobfind-office-german-thess",
-   "active": true,
+   "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
