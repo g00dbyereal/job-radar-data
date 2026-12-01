@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -1238,7 +1238,7 @@
   },
   {
    "id": "rr-mwdn-customer-success-manager-greece-remote",
-   "active": true,
+   "active": false,
    "company": "MWDN",
    "firstSeen": "2026-11-23",
    "kind": "Unknown",
