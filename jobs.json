@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -364,7 +364,7 @@
   },
   {
    "id": "jobfind-aca-customer-service-orders-serres",
-   "active": true,
+   "active": false,
    "company": "ACA Lighting Apostolidis Group",
    "firstSeen": "2026-11-27",
    "kind": "In-house",
@@ -744,7 +744,7 @@
   },
   {
    "id": "karag-marketing-serres",
-   "active": true,
+   "active": false,
    "company": "KARAG",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -817,6 +817,25 @@
    "source": "jobfind.gr",
    "title": "Talent Acquisition Specialist – Serres",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bdeaed90-5851-4ec9-82be-5d6733e80fef/"
+  },
+  {
+   "id": "randstad-deutschsprachige-kundenberater-thess-38566",
+   "active": true,
+   "company": "Randstad client",
+   "firstSeen": "2026-12-02",
+   "kind": "Unknown",
+   "langs": "German, Greek/English",
+   "level": "Agent",
+   "location": "Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "Front-line German customer care in Thessaloniki, a step down from your supervisor level. Pay is at the upper end for agent roles, but ask Randstad about shifts and whether home working is possible.",
+   "payMin": 1250,
+   "posted": "2026-11-02",
+   "salary": "€1,250–1,500 gross/month",
+   "setup": "Not stated",
+   "source": "randstad.gr",
+   "title": "Deutschsprachige Kundenberater (m/w)",
+   "url": "https://www.randstad.gr/en/jobs/deutschsprachige-kundenberater-mw_thessaloniki_38566/"
   },
   {
    "id": "randstad-german-cc-specialist-thess",
@@ -1140,6 +1159,25 @@
    "source": "regiocom careers",
    "title": "Personalentwickler (m/w/d)",
    "url": "https://cc-jobs.regiocom.com/jobs/id/personalentwickler-mwd"
+  },
+  {
+   "id": "regiocom-projektleiter-musikrechte-thess",
+   "active": true,
+   "company": "regiocom Customer Care SE",
+   "firstSeen": "2026-12-02",
+   "kind": "Outsourcer",
+   "langs": "German C1, PC skills",
+   "level": "Lead / Ops",
+   "location": "Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "A project manager role for a music-industry client: planning, steering the project team, reporting to stakeholders. That is close to what you do as a supervisor, but away from the phones. regiocom is a call-center company (same industry as TP), the ad doesn't say if home office is possible, so ask.",
+   "payMin": null,
+   "posted": "2026-12-01",
+   "salary": "Pay not listed (commission on top mentioned)",
+   "setup": "Not stated",
+   "source": "cc-jobs.regiocom.com",
+   "title": "Projektleiter Musikrechte (m/w/d)",
+   "url": "https://cc-jobs.regiocom.com/jobs/id/projektleiter-musikrechte-mwd"
   },
   {
    "id": "regiocom-recruiter-thess",
