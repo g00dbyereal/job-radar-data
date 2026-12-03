@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -136,7 +136,7 @@
   },
   {
    "id": "avedo-kundenberater-premium-bank-thess",
-   "active": true,
+   "active": false,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
    "kind": "Outsourcer",
@@ -155,7 +155,7 @@
   },
   {
    "id": "avedo-kundenberater-vwfs-thess",
-   "active": true,
+   "active": false,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
    "kind": "Outsourcer",
@@ -420,6 +420,25 @@
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/85a64e1e-27e3-4c76-92c2-dce30e36c21d/"
   },
   {
+   "id": "jobfind-back-office-car-dealer-serres",
+   "active": true,
+   "company": "Αφοί Ιωαννίδη Α.Ε. (car dealer)",
+   "firstSeen": "2026-12-03",
+   "kind": "In-house",
+   "langs": "Greek, English (good)",
+   "level": "Specialist",
+   "location": "Serres (8th km Serres–Thessaloniki road)",
+   "mode": "Serres",
+   "note": "A real in-house office job at a regional car dealership in Serres: vehicle transfers, leasing and financing paperwork, customer contact. No German needed, so it's a step sideways in skills, but it's a calm daytime role close to home. Ask about the salary early, since the ad doesn't state it.",
+   "payMin": null,
+   "posted": "2026-12-02",
+   "salary": "Pay not listed (\"good fixed salary\")",
+   "setup": "Office",
+   "source": "jobfind.gr",
+   "title": "Υπάλληλος Γραφείου / Back Office",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bf8903d8-a877-4559-a4d6-662e60c0301f/"
+  },
+  {
    "id": "jobfind-deutschsprachige-kundenberater-thess",
    "active": true,
    "company": "Employer not named (telecom support)",
@@ -496,6 +515,25 @@
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/82f9c0bb-1bba-4d56-86f1-d4556fbd1112/"
   },
   {
+   "id": "jobfind-german-accountant-thess",
+   "active": true,
+   "company": "Employer not named (accounting firm with German/Austrian/Swiss clients)",
+   "firstSeen": "2026-12-03",
+   "kind": "In-house",
+   "langs": "German (native-level), Greek, English",
+   "level": "Specialist",
+   "location": "Central Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "Your German is the selling point here: you'd talk to German-speaking clients by phone, email and online meetings. The ad welcomes people without accounting experience too, but the work is bookkeeping and tax filings, so it's a real career switch and the pay depends on your experience. Worth a conversation if you fancy leaving customer service behind.",
+   "payMin": null,
+   "posted": "2026-12-03",
+   "salary": "€900–1,600 net/month",
+   "setup": "Office",
+   "source": "jobfind.gr",
+   "title": "Λογιστής / Λογίστρια – Εξυπηρέτηση Γερμανόφωνων Πελατών",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/35893855-8d59-4ded-9e9e-a04c4f1b5742/"
+  },
+  {
    "id": "jobfind-german-csa-remote",
    "active": true,
    "company": "Employer not named",
@@ -513,6 +551,25 @@
    "source": "jobfind.gr",
    "title": "German Customer Service Agent – Remote / On-site in Greece",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/92bba0b7-797e-4ade-aa36-3f5fa4a799bf/"
+  },
+  {
+   "id": "jobfind-german-customer-service-wfh-1100",
+   "active": true,
+   "company": "Employer not named",
+   "firstSeen": "2026-12-03",
+   "kind": "Unknown",
+   "langs": "German (excellent), English (sufficient)",
+   "level": "Agent",
+   "location": "Remote, Greece (work from home)",
+   "mode": "Remote",
+   "note": "Fully from home from anywhere in Greece, but it's front-line work and the pay is well below the €1,500 mark and below what you'd expect as a supervisor. Only worth it as a stopgap; the employer isn't named, so ask who it is and what shifts you'd work.",
+   "payMin": 1100,
+   "posted": "2026-11-30",
+   "salary": "€1,100–1,300 gross/month",
+   "setup": "Work from home",
+   "source": "jobfind.gr",
+   "title": "Εξυπηρέτηση Γερμανόφωνων Πελατών - Εργασία από το σπίτι",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a0c514a2-54a5-4bc4-b8b7-ffd581c507af/"
   },
   {
    "id": "jobfind-german-telecom-csr-thess-hybrid",
@@ -1273,6 +1330,25 @@
    "source": "regiocom careers",
    "title": "Kundenservicemitarbeiter für Vodafone (m/w/d)",
    "url": "https://cc-jobs.regiocom.com/jobs/id/kundenservicemitarbeiter-fuer-vodafone-mwd"
+  },
+  {
+   "id": "rr-gcg-german-insurance-agent-greece-remote",
+   "active": true,
+   "company": "Global Career Group (recruiter, for an insurance client)",
+   "firstSeen": "2026-12-03",
+   "kind": "Outsourcer",
+   "langs": "German (C1/native), English (B2–C1)",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "100% remote within Greece with a Greek employment contract, but it's front-line, same industry as TP, and the shifts are long: Mon–Fri 09:00–22:00 plus rotating weekends. The pay isn't listed, so ask before you invest time.",
+   "payMin": null,
+   "posted": "~2026-11-27",
+   "salary": "Pay not listed",
+   "setup": "Fully remote",
+   "source": "remoterocketship.com",
+   "title": "German-Speaking Customer Service Agent – Insurance Sector",
+   "url": "https://www.remoterocketship.com/publicjobs/company/global-career-group/jobs/german-speaking-customer-service-agent-insurance-sector-worldwide-remote/"
   },
   {
    "id": "rr-mwdn-customer-success-manager-greece-remote",
