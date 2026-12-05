@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "jobs": [
   {
+   "id": "aca-import-office-serres",
    "active": true,
    "company": "ACA Lighting",
    "firstSeen": "2026-11-18",
@@ -17,10 +18,10 @@
    "setup": "Office, Mon–Fri",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραφείου Τμήματος Εισαγωγών (Import department office employee)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/712f03d5-4579-4d5d-8a4a-75b88dc17573/",
-   "id": "aca-import-office-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/712f03d5-4579-4d5d-8a4a-75b88dc17573/"
   },
   {
+   "id": "aca-procurement-head-serres",
    "active": true,
    "company": "ACA Lighting Apostolidis Group",
    "firstSeen": "2026-11-19",
@@ -36,10 +37,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Προϊστάμενος / Υπεύθυνος Τμήματος Προμηθειών (Head of Procurement)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/ce13ee3b-cf14-4b61-8b13-e63ddb26ce3f/",
-   "id": "aca-procurement-head-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/ce13ee3b-cf14-4b61-8b13-e63ddb26ce3f/"
   },
   {
+   "id": "anan-reception-admin-serres",
    "active": true,
    "company": "ΚΑΑ «ΑΝΑΝΕΩΣΗ» rehabilitation centre",
    "firstSeen": "2026-11-19",
@@ -55,10 +56,10 @@
    "setup": "Office, full-time",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραμματειακής Υποστήριξης (Admin / reception)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/0251a1ca-7ff1-4112-b6f1-896adb5db61d/",
-   "id": "anan-reception-admin-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/0251a1ca-7ff1-4112-b6f1-896adb5db61d/"
   },
   {
+   "id": "auslandsjob-insurance-remote-greece",
    "active": true,
    "company": "Large German insurance group (name not given)",
    "firstSeen": "2026-11-22",
@@ -74,10 +75,10 @@
    "setup": "Fully remote",
    "source": "auslandsjob.de",
    "title": "Remote als Versicherungs-Kundenberater (m/w/d) aus Griechenland",
-   "url": "https://www.auslandsjob.de/jobs/kundenberater-remote-deutsche-versicherung-griechenland/",
-   "id": "auslandsjob-insurance-remote-greece"
+   "url": "https://www.auslandsjob.de/jobs/kundenberater-remote-deutsche-versicherung-griechenland/"
   },
   {
+   "id": "avedo-call-center-agent-deutsch-thess",
    "active": true,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
@@ -93,10 +94,10 @@
    "setup": "Office, shifts",
    "source": "jobs.avedo.de",
    "title": "Call Center Agent (m/w/d) Deutsch",
-   "url": "https://jobs.avedo.de/o/call-center-agent-german-thessaloniki-2237592",
-   "id": "avedo-call-center-agent-deutsch-thess"
+   "url": "https://jobs.avedo.de/o/call-center-agent-german-thessaloniki-2237592"
   },
   {
+   "id": "avedo-customer-support-sales-thess",
    "active": true,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
@@ -112,10 +113,10 @@
    "setup": "Office",
    "source": "jobs.avedo.de",
    "title": "Customer Support Sales (m/w/d) Deutsch",
-   "url": "https://jobs.avedo.de/o/customer-support-sales-thessaloniki-2567255",
-   "id": "avedo-customer-support-sales-thess"
+   "url": "https://jobs.avedo.de/o/customer-support-sales-thessaloniki-2567255"
   },
   {
+   "id": "avedo-kundenberater-direktbank-thess",
    "active": true,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
@@ -131,10 +132,10 @@
    "setup": "Office, shifts incl. weekends",
    "source": "avedo.de",
    "title": "Kundenberater Direktbank (m/w/d)",
-   "url": "https://jobs.avedo.de/o/kundenberater-direktbank-thessaloniki-2720928",
-   "id": "avedo-kundenberater-direktbank-thess"
+   "url": "https://jobs.avedo.de/o/kundenberater-direktbank-thessaloniki-2720928"
   },
   {
+   "id": "avedo-kundenberater-premium-bank-thess",
    "active": false,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
@@ -150,10 +151,10 @@
    "setup": "Hybrid (home office option), shifts Mon–Sun incl. nights",
    "source": "jobs.avedo.de",
    "title": "Kundenberater (m/w/d) Premium Bank inkl. Nachtschichten",
-   "url": "https://jobs.avedo.de/o/kundenberater-premium-bank-thessaloniki-2741691",
-   "id": "avedo-kundenberater-premium-bank-thess"
+   "url": "https://jobs.avedo.de/o/kundenberater-premium-bank-thessaloniki-2741691"
   },
   {
+   "id": "avedo-kundenberater-vwfs-thess",
    "active": false,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
@@ -169,10 +170,10 @@
    "setup": "Office, Mon–Fri 10:00–18:30",
    "source": "jobs.avedo.de",
    "title": "Kundenberater (m/w/d) Volkswagen Financial Services",
-   "url": "https://jobs.avedo.de/o/kundenberater-volkswagen-financial-services-thessaloniki-2677937",
-   "id": "avedo-kundenberater-vwfs-thess"
+   "url": "https://jobs.avedo.de/o/kundenberater-volkswagen-financial-services-thessaloniki-2677937"
   },
   {
+   "id": "avedo-ld-specialist-thess",
    "active": true,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
@@ -188,10 +189,10 @@
    "setup": "Hybrid (up to 2 home-office days)",
    "source": "avedo.de",
    "title": "Learning & Development Specialist (m/w/d)",
-   "url": "https://www.avedo.de/thessaloniki-connect/job/learning-amp-development-specialist-thessaloniki-2670417",
-   "id": "avedo-ld-specialist-thess"
+   "url": "https://www.avedo.de/thessaloniki-connect/job/learning-amp-development-specialist-thessaloniki-2670417"
   },
   {
+   "id": "conduent-ops-manager-assistant",
    "active": true,
    "company": "Conduent",
    "firstSeen": "2026-11-18",
@@ -207,10 +208,10 @@
    "setup": "Office, Mon–Fri",
    "source": "LinkedIn / dejobs",
    "title": "Operations Manager Assistant",
-   "url": "https://militaryspouse.dejobs.org/thessaloniki-grc/thessaloniki-operations-manager-assistant/424D7F9D223842528B613CAC4D54646C/job",
-   "id": "conduent-ops-manager-assistant"
+   "url": "https://militaryspouse.dejobs.org/thessaloniki-grc/thessaloniki-operations-manager-assistant/424D7F9D223842528B613CAC4D54646C/job"
   },
   {
+   "id": "conduent-teamleiter-thess",
    "active": true,
    "company": "Conduent",
    "firstSeen": "2026-11-18",
@@ -226,10 +227,10 @@
    "setup": "Hybrid",
    "source": "skywalker.gr",
    "title": "Teamleiter (m/w/d) – Hybrid Thessaloniki",
-   "url": "https://www.skywalker.gr/en/aggelia-ergasias/01jrwh6qtgm2w3n032671x73e9/teamleiter--m-w-d--hybrid-thessaloniki-in-vollzeit",
-   "id": "conduent-teamleiter-thess"
+   "url": "https://www.skywalker.gr/en/aggelia-ergasias/01jrwh6qtgm2w3n032671x73e9/teamleiter--m-w-d--hybrid-thessaloniki-in-vollzeit"
   },
   {
+   "id": "conduent-wfm-rta",
    "active": true,
    "company": "Conduent",
    "firstSeen": "2026-11-18",
@@ -245,10 +246,10 @@
    "setup": "Not stated",
    "source": "kariera.gr",
    "title": "Workforce Management Real Time Analyst (m/w/d)",
-   "url": "https://www.kariera.gr/jobs/administrative-or-secretarial-jobs/240553",
-   "id": "conduent-wfm-rta"
+   "url": "https://www.kariera.gr/jobs/administrative-or-secretarial-jobs/240553"
   },
   {
+   "id": "crossborder-german-cs-advisor-greece",
    "active": true,
    "company": "Cross Border Talents (recruiter)",
    "firstSeen": "2026-11-19",
@@ -264,10 +265,10 @@
    "setup": "Remote for selected teams; otherwise office",
    "source": "freehire.me",
    "title": "German-Speaking Customer Service Advisor | Greece",
-   "url": "https://freehire.me/jobs/german-speaking-customer-service-advisor-greece-cross-border-talents-tklsnbrf",
-   "id": "crossborder-german-cs-advisor-greece"
+   "url": "https://freehire.me/jobs/german-speaking-customer-service-advisor-greece-cross-border-talents-tklsnbrf"
   },
   {
+   "id": "eneba-cs-team-lead",
    "active": true,
    "company": "Eneba",
    "firstSeen": "2026-11-18",
@@ -283,10 +284,10 @@
    "setup": "Fully remote",
    "source": "Remote Rocketship",
    "title": "Customer Support Team Lead",
-   "url": "https://www.remoterocketship.com/gb/company/eneba/jobs/customer-support-team-lead-europe-remote/",
-   "id": "eneba-cs-team-lead"
+   "url": "https://www.remoterocketship.com/gb/company/eneba/jobs/customer-support-team-lead-europe-remote/"
   },
   {
+   "id": "foundever-german-healthcare-remote",
    "active": true,
    "company": "Foundever",
    "firstSeen": "2026-11-18",
@@ -302,10 +303,10 @@
    "setup": "Fully remote",
    "source": "freehire.me",
    "title": "German Customer Support Specialist – Healthcare – Remote in Greece",
-   "url": "https://freehire.me/jobs/german-customer-support-specialist-for-a-healthcare-innovation-company-remote-in-greece-foundever-na3rtv7d",
-   "id": "foundever-german-healthcare-remote"
+   "url": "https://freehire.me/jobs/german-customer-support-specialist-for-a-healthcare-innovation-company-remote-in-greece-foundever-na3rtv7d"
   },
   {
+   "id": "freehire-cbtalents-german-cs-tech-support-thess",
    "active": true,
    "company": "CB Talents (recruiter, for an international brand)",
    "firstSeen": "2026-12-04",
@@ -321,10 +322,10 @@
    "setup": "Office, rotating shifts",
    "source": "freehire.me",
    "title": "German-Speaking Customer & Technical Support Specialist - Thessaloniki",
-   "url": "https://freehire.me/jobs/german-speaking-customer-technical-support-specialist-thessaloniki-cb-talents-sp-4vev7s4u",
-   "id": "freehire-cbtalents-german-cs-tech-support-thess"
+   "url": "https://freehire.me/jobs/german-speaking-customer-technical-support-specialist-thessaloniki-cb-talents-sp-4vev7s4u"
   },
   {
+   "id": "freehire-enterprise-csm-german-saas-remote",
    "active": true,
    "company": "Employer not named (SaaS / AI automation partner of a recruiter)",
    "firstSeen": "2026-11-30",
@@ -340,10 +341,29 @@
    "setup": "Fully remote",
    "source": "kariera.gr (via freehire.me)",
    "title": "Enterprise Client Success Manager SaaS (m/f/d) – German Speaking",
-   "url": "https://freehire.me/jobs/enterprise-client-success-manager-saas-m-f-d-german-speaking-kariera-gr-x6qkreel",
-   "id": "freehire-enterprise-csm-german-saas-remote"
+   "url": "https://freehire.me/jobs/enterprise-client-success-manager-saas-m-f-d-german-speaking-kariera-gr-x6qkreel"
   },
   {
+   "id": "freehire-grun-smiles-kundenberater-remote-greece",
+   "active": true,
+   "company": "GRÜN smiles",
+   "firstSeen": "2026-12-05",
+   "kind": "Unknown",
+   "langs": "German (native level), Greek/English helpful",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Fully remote German phone and written support, booking appointments with hearing-care partners; the ad says no cold calling and no selling. It is front-line, so a step down from supervising, and the ad is about five weeks old, so check it is still open.",
+   "payMin": null,
+   "posted": "2026-10-30",
+   "salary": "Pay not listed",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "Kundenberater:in (Deutsch) – Remote aus Griechenland",
+   "url": "https://freehire.me/jobs/kundenberater-in-deutsch-remote-aus-griechenland-grun-smiles-eu3dvgkx"
+  },
+  {
+   "id": "ignite-german-support-remote",
    "active": true,
    "company": "Ignite",
    "firstSeen": "2026-11-18",
@@ -359,10 +379,10 @@
    "setup": "Fully remote",
    "source": "resumebuilder.careers",
    "title": "German Speaking Customer Support Representative (Remote in Greece)",
-   "url": "https://www.resumebuilder.careers/job/ignite-german-speaking-customer-support-representative-remote-in-greece",
-   "id": "ignite-german-support-remote"
+   "url": "https://www.resumebuilder.careers/job/ignite-german-speaking-customer-support-representative-remote-in-greece"
   },
   {
+   "id": "interaction-brokers-admin-serres",
    "active": true,
    "company": "Interaction Brokers",
    "firstSeen": "2026-11-19",
@@ -378,10 +398,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραμματειακής Υποστήριξης (Διοικητικός Υπάλληλος)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/5f1d4c6f-bb5f-48f4-b8f1-a649a898a4fb/",
-   "id": "interaction-brokers-admin-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/5f1d4c6f-bb5f-48f4-b8f1-a649a898a4fb/"
   },
   {
+   "id": "jobfind-aca-customer-service-orders-serres",
    "active": false,
    "company": "ACA Lighting Apostolidis Group",
    "firstSeen": "2026-11-27",
@@ -397,10 +417,10 @@
    "setup": "Office, Mon–Fri",
    "source": "jobfind.gr",
    "title": "Εξυπηρέτηση Πελατών - Παραγγελιοληψία - Τιμολόγηση (Customer service, order entry & invoicing)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2fd20717-6636-457f-a48c-0497b2ede739/",
-   "id": "jobfind-aca-customer-service-orders-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2fd20717-6636-457f-a48c-0497b2ede739/"
   },
   {
+   "id": "jobfind-aktina-sales-account-mgr-german-thess",
    "active": true,
    "company": "AKTINA CDS Greece",
    "firstSeen": "2026-11-19",
@@ -416,10 +436,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Υπεύθυνος / Υπεύθυνη Πωλήσεων Εξωτερικού - Sales Account Manager (Γνώση Γερμανικών)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a141fc01-9f79-4dfe-83fb-0425b0acd0fe/",
-   "id": "jobfind-aktina-sales-account-mgr-german-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a141fc01-9f79-4dfe-83fb-0425b0acd0fe/"
   },
   {
+   "id": "jobfind-b2b-sales-german-wfh",
    "active": false,
    "company": "Employer not named (agency for a German IT-services company)",
    "firstSeen": "2026-11-19",
@@ -435,10 +455,10 @@
    "setup": "Work from home",
    "source": "jobfind.gr",
    "title": "B2B Εκπρόσωπος Πωλήσεων στα Γερμανικά - Εργασία από το σπίτι",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/85a64e1e-27e3-4c76-92c2-dce30e36c21d/",
-   "id": "jobfind-b2b-sales-german-wfh"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/85a64e1e-27e3-4c76-92c2-dce30e36c21d/"
   },
   {
+   "id": "jobfind-back-office-car-dealer-serres",
    "active": true,
    "company": "Αφοί Ιωαννίδη Α.Ε. (car dealer)",
    "firstSeen": "2026-12-03",
@@ -454,10 +474,29 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραφείου / Back Office",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bf8903d8-a877-4559-a4d6-662e60c0301f/",
-   "id": "jobfind-back-office-car-dealer-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bf8903d8-a877-4559-a4d6-662e60c0301f/"
   },
   {
+   "id": "jobfind-datavision-operations-business-support-thess",
+   "active": true,
+   "company": "DATAVISION (IT company)",
+   "firstSeen": "2026-12-05",
+   "kind": "In-house",
+   "langs": "Greek, very good English",
+   "level": "Specialist",
+   "location": "Stavroupoli, Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "An in-house operations and back-office role at a small Thessaloniki IT firm: you would run the daily office flow, quotes, orders, invoicing and chase open items for management. No phones all day and the pay is listed, but it is a step sideways from team leading, and German is not needed.",
+   "payMin": 1500,
+   "posted": "2026-12-04",
+   "salary": "€1,500–1,800 gross/month",
+   "setup": "Office",
+   "source": "jobfind.gr",
+   "title": "Operations & Business Support Executive",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/444e2b8a-3a9f-4489-b9f4-75c6072c1807/"
+  },
+  {
+   "id": "jobfind-deutschsprachige-kundenberater-thess",
    "active": true,
    "company": "Employer not named (telecom support)",
    "firstSeen": "2026-11-19",
@@ -473,10 +512,10 @@
    "setup": "Office, flexible hours",
    "source": "jobfind.gr",
    "title": "Deutschsprachige Kundenberater",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c30d5f0a-a703-43d8-88ea-982919ae9920/",
-   "id": "jobfind-deutschsprachige-kundenberater-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c30d5f0a-a703-43d8-88ea-982919ae9920/"
   },
   {
+   "id": "jobfind-dispatch-invoicing-office-serres",
    "active": true,
    "company": "Employer not named (trading & distribution company)",
    "firstSeen": "2026-11-23",
@@ -492,10 +531,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραφείου Κίνησης – Τιμολόγηση & Οργάνωση Αποστολών",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/56497bac-5660-41cb-8d84-6b65567f8608/",
-   "id": "jobfind-dispatch-invoicing-office-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/56497bac-5660-41cb-8d84-6b65567f8608/"
   },
   {
+   "id": "jobfind-export-order-clerk-german-thess",
    "active": true,
    "company": "Employer not named (clothing exporter)",
    "firstSeen": "2026-11-19",
@@ -511,10 +550,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Υπάλληλος διεκπεραίωσης παραγγελιών & εξαγωγών (Άριστη γνώση Γερμανικών)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a140df9b-fbca-4f7f-b5a7-1363d37ea076/",
-   "id": "jobfind-export-order-clerk-german-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a140df9b-fbca-4f7f-b5a7-1363d37ea076/"
   },
   {
+   "id": "jobfind-export-sales-thermi",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
@@ -530,10 +569,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Export Sales Executive",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/82f9c0bb-1bba-4d56-86f1-d4556fbd1112/",
-   "id": "jobfind-export-sales-thermi"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/82f9c0bb-1bba-4d56-86f1-d4556fbd1112/"
   },
   {
+   "id": "jobfind-german-accountant-thess",
    "active": true,
    "company": "Employer not named (accounting firm with German/Austrian/Swiss clients)",
    "firstSeen": "2026-12-03",
@@ -549,10 +588,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Λογιστής / Λογίστρια – Εξυπηρέτηση Γερμανόφωνων Πελατών",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/35893855-8d59-4ded-9e9e-a04c4f1b5742/",
-   "id": "jobfind-german-accountant-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/35893855-8d59-4ded-9e9e-a04c4f1b5742/"
   },
   {
+   "id": "jobfind-german-csa-remote",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
@@ -568,10 +607,10 @@
    "setup": "Work from home",
    "source": "jobfind.gr",
    "title": "German Customer Service Agent – Remote / On-site in Greece",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/92bba0b7-797e-4ade-aa36-3f5fa4a799bf/",
-   "id": "jobfind-german-csa-remote"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/92bba0b7-797e-4ade-aa36-3f5fa4a799bf/"
   },
   {
+   "id": "jobfind-german-customer-service-wfh-1100",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-12-03",
@@ -587,10 +626,10 @@
    "setup": "Work from home",
    "source": "jobfind.gr",
    "title": "Εξυπηρέτηση Γερμανόφωνων Πελατών - Εργασία από το σπίτι",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a0c514a2-54a5-4bc4-b8b7-ffd581c507af/",
-   "id": "jobfind-german-customer-service-wfh-1100"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a0c514a2-54a5-4bc4-b8b7-ffd581c507af/"
   },
   {
+   "id": "jobfind-german-telecom-csr-thess-hybrid",
    "active": true,
    "company": "Employer not named (multinational telecom)",
    "firstSeen": "2026-11-19",
@@ -606,11 +645,11 @@
    "setup": "Office for 3 months, then hybrid",
    "source": "jobfind.gr",
    "title": "Εκπρόσωπος εξυπηρέτησης πελατών στα Γερμανικά - Θεσσαλονίκη",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2db3b724-b562-4868-ac25-65299bb90d0f/",
-   "id": "jobfind-german-telecom-csr-thess-hybrid"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2db3b724-b562-4868-ac25-65299bb90d0f/"
   },
   {
-   "active": true,
+   "id": "jobfind-inside-sales-electrical-serres",
+   "active": false,
    "company": "Employer not named (large trading company)",
    "firstSeen": "2026-11-24",
    "kind": "In-house",
@@ -625,10 +664,29 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Εσωτερικός Πωλητής με Ηλεκτρολογικές γνώσεις (Inside sales, electrical knowledge)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b669b8fd-ee7a-4616-803e-c35141153131/",
-   "id": "jobfind-inside-sales-electrical-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b669b8fd-ee7a-4616-803e-c35141153131/"
   },
   {
+   "id": "jobfind-interaction-telesales-office-serres",
+   "active": true,
+   "company": "Interaction",
+   "firstSeen": "2026-12-05",
+   "kind": "Unknown",
+   "langs": "Greek, some English helpful",
+   "level": "Agent",
+   "location": "Serres",
+   "mode": "Serres",
+   "note": "Phone sales of electricity plans, and the ad says you could work from home from any area. Honest warning: it is front-line target-driven sales, a step down from supervising, and no pay figure is shown. Only worth it if you want a very easy move to home working.",
+   "payMin": null,
+   "posted": "2026-12-02",
+   "salary": "Fixed monthly salary plus monthly target bonus (amount not listed)",
+   "setup": "Office in Serres, remote work possible from anywhere",
+   "source": "jobfind.gr",
+   "title": "Υπάλληλος γραφείου τηλεφωνικών πωλήσεων ρεύματος (Telephone sales, energy)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/f7bdff21-f7ec-4cb7-9aff-8282b3139ba1/"
+  },
+  {
+   "id": "jobfind-intl-client-mgmt-oraiokastro",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
@@ -644,10 +702,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Στέλεχος διαχείρισης πελατών εξωτερικού (International client manager)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/9419ec4f-d71a-4f7f-80d1-cc9eb2fb0e01/",
-   "id": "jobfind-intl-client-mgmt-oraiokastro"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/9419ec4f-d71a-4f7f-80d1-cc9eb2fb0e01/"
   },
   {
+   "id": "jobfind-irepair-customer-service-serres",
    "active": false,
    "company": "iRepair",
    "firstSeen": "2026-11-19",
@@ -663,10 +721,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Υπάλληλος εξυπηρέτησης πελατών - Customer Service",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e0b5dfd9-efdc-44bb-b09f-78c98ee4ecaf/",
-   "id": "jobfind-irepair-customer-service-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e0b5dfd9-efdc-44bb-b09f-78c98ee4ecaf/"
   },
   {
+   "id": "jobfind-kundenberater-thess",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
@@ -682,10 +740,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Kundenberater (m/w/d)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/235434eb-f612-482e-8a4e-7934d4fe4d92/",
-   "id": "jobfind-kundenberater-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/235434eb-f612-482e-8a4e-7934d4fe4d92/"
   },
   {
+   "id": "jobfind-kundenberater-wfh",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
@@ -701,10 +759,10 @@
    "setup": "Work from home",
    "source": "jobfind.gr",
    "title": "Kundenberater (m/w/d) – work from home",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/cad9e521-a12a-4571-95c9-5dda4c691cb3/",
-   "id": "jobfind-kundenberater-wfh"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/cad9e521-a12a-4571-95c9-5dda4c691cb3/"
   },
   {
+   "id": "jobfind-logistics-associate-office-serres",
    "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-19",
@@ -720,10 +778,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Logistics Associate – Υπάλληλος Γραφείου Αποθήκης Τελικών Προϊόντων",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/67fd1d21-fa53-4232-b2a9-4864aadbe07b/",
-   "id": "jobfind-logistics-associate-office-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/67fd1d21-fa53-4232-b2a9-4864aadbe07b/"
   },
   {
+   "id": "jobfind-multilingual-support-wfh",
    "active": true,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
@@ -739,11 +797,11 @@
    "setup": "Work from home",
    "source": "jobfind.gr",
    "title": "Customer Support in Greece with German, Dutch, Danish or Norwegian",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/da6e4d2e-4a3d-4550-83d5-e10d99b922a6/",
-   "id": "jobfind-multilingual-support-wfh"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/da6e4d2e-4a3d-4550-83d5-e10d99b922a6/"
   },
   {
-   "active": true,
+   "id": "jobfind-office-furniture-showroom-serres",
+   "active": false,
    "company": "Employer not named (furniture factory)",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -758,10 +816,10 @@
    "setup": "Office, regular hours",
    "source": "jobfind.gr",
    "title": "Υπάλληλος γραφείου",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/8727b3c6-4e76-41ee-aadb-582eb649d3f0/",
-   "id": "jobfind-office-furniture-showroom-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/8727b3c6-4e76-41ee-aadb-582eb649d3f0/"
   },
   {
+   "id": "jobfind-office-german-thess",
    "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-19",
@@ -777,10 +835,10 @@
    "setup": "Office, full-time",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραφείου με άριστη γνώση γερμανικών (Office employee with excellent German)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/616cf316-484d-4eb2-b153-910a953e038a/",
-   "id": "jobfind-office-german-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/616cf316-484d-4eb2-b153-910a953e038a/"
   },
   {
+   "id": "jobfind-planettc-ops-call-center-thess",
    "active": false,
    "company": "Planet-TC",
    "firstSeen": "2026-11-19",
@@ -796,10 +854,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Στελέχη Τηλεφωνικού Κέντρου Υποστήριξης Τεχνικών Έργων (Operational Call Center)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b57d5528-6f84-416b-80a2-4174faecd5cc/",
-   "id": "jobfind-planettc-ops-call-center-thess"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b57d5528-6f84-416b-80a2-4174faecd5cc/"
   },
   {
+   "id": "jobfind-vodafone-business-advisors-adecco-serres",
    "active": true,
    "company": "Adecco HR (for a Vodafone client)",
    "firstSeen": "2026-11-19",
@@ -815,10 +873,10 @@
    "setup": "Not stated",
    "source": "jobfind.gr",
    "title": "Business Advisors Vodafone (Σέρρες)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/4d785c75-c13d-4e20-81e8-b41ad66a9b39/",
-   "id": "jobfind-vodafone-business-advisors-adecco-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/4d785c75-c13d-4e20-81e8-b41ad66a9b39/"
   },
   {
+   "id": "karag-marketing-serres",
    "active": false,
    "company": "KARAG",
    "firstSeen": "2026-11-19",
@@ -834,10 +892,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Στέλεχος τμήματος Marketing",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/995ff630-1749-4fce-82de-9ab3f28332f1/",
-   "id": "karag-marketing-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/995ff630-1749-4fce-82de-9ab3f28332f1/"
   },
   {
+   "id": "krikri-hr-business-partner-serres",
    "active": true,
    "company": "Kri Kri",
    "firstSeen": "2026-11-18",
@@ -853,10 +911,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "HR Business Partner – Operations – Serres",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c6e69152-e39e-4c74-87da-fd6afb42128e/",
-   "id": "krikri-hr-business-partner-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c6e69152-e39e-4c74-87da-fd6afb42128e/"
   },
   {
+   "id": "krikri-supply-planner-serres",
    "active": false,
    "company": "Kri Kri",
    "firstSeen": "2026-11-19",
@@ -872,10 +930,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Supply Planner - Serres",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/1ec038a5-1e19-4535-b250-f464ae0b681a/",
-   "id": "krikri-supply-planner-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/1ec038a5-1e19-4535-b250-f464ae0b681a/"
   },
   {
+   "id": "krikri-talent-acquisition-serres",
    "active": true,
    "company": "Kri Kri",
    "firstSeen": "2026-11-18",
@@ -891,10 +949,10 @@
    "setup": "Office",
    "source": "jobfind.gr",
    "title": "Talent Acquisition Specialist – Serres",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bdeaed90-5851-4ec9-82be-5d6733e80fef/",
-   "id": "krikri-talent-acquisition-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/bdeaed90-5851-4ec9-82be-5d6733e80fef/"
   },
   {
+   "id": "randstad-deutschsprachige-kundenberater-thess-38566",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-12-02",
@@ -910,10 +968,10 @@
    "setup": "Not stated",
    "source": "randstad.gr",
    "title": "Deutschsprachige Kundenberater (m/w)",
-   "url": "https://www.randstad.gr/en/jobs/deutschsprachige-kundenberater-mw_thessaloniki_38566/",
-   "id": "randstad-deutschsprachige-kundenberater-thess-38566"
+   "url": "https://www.randstad.gr/en/jobs/deutschsprachige-kundenberater-mw_thessaloniki_38566/"
   },
   {
+   "id": "randstad-german-cc-specialist-thess",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-18",
@@ -929,10 +987,10 @@
    "setup": "Not stated",
    "source": "Randstad Greece",
    "title": "German customer care specialist",
-   "url": "https://www.randstad.gr/en/jobs/german-customer-care-specialist-mf_thessaloniki_48608/",
-   "id": "randstad-german-cc-specialist-thess"
+   "url": "https://www.randstad.gr/en/jobs/german-customer-care-specialist-mf_thessaloniki_48608/"
   },
   {
+   "id": "randstad-german-content-moderator-thess",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-19",
@@ -948,10 +1006,10 @@
    "setup": "Not stated",
    "source": "randstad.gr",
    "title": "German content moderator (m/f)",
-   "url": "https://www.randstad.gr/en/jobs/german-content-moderator-mf_thessaloniki_50098/",
-   "id": "randstad-german-content-moderator-thess"
+   "url": "https://www.randstad.gr/en/jobs/german-content-moderator-mf_thessaloniki_50098/"
   },
   {
+   "id": "randstad-german-cs-wfh-38702",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-19",
@@ -967,10 +1025,10 @@
    "setup": "Work from home",
    "source": "randstad.gr",
    "title": "Εξυπηρέτηση Γερμανόφωνων Πελατών - Εργασία από το σπίτι",
-   "url": "https://www.randstad.gr/theseis-ergasias/eksypiretisi-pelaton-sta-germanika-ag-ergasia-apo-to-spiti_ergasia-apo-to-spiti_38702/",
-   "id": "randstad-german-cs-wfh-38702"
+   "url": "https://www.randstad.gr/theseis-ergasias/eksypiretisi-pelaton-sta-germanika-ag-ergasia-apo-to-spiti_ergasia-apo-to-spiti_38702/"
   },
   {
+   "id": "randstad-german-csa-remote",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-18",
@@ -986,10 +1044,10 @@
    "setup": "Fully remote",
    "source": "Randstad Greece",
    "title": "German customer service agent – remote",
-   "url": "https://www.randstad.gr/en/jobs/german-customer-service-agent-mf-remote_remote-all-over-greece_38634/",
-   "id": "randstad-german-csa-remote"
+   "url": "https://www.randstad.gr/en/jobs/german-customer-service-agent-mf-remote_remote-all-over-greece_38634/"
   },
   {
+   "id": "randstad-german-csr-thess",
    "active": true,
    "company": "Randstad client (new company in Thessaloniki)",
    "firstSeen": "2026-11-18",
@@ -1005,10 +1063,10 @@
    "setup": "Not stated",
    "source": "Randstad Greece",
    "title": "German customer service representative",
-   "url": "https://www.randstad.gr/en/jobs/german-customer-service-representative-mf_thessaloniki_39007/",
-   "id": "randstad-german-csr-thess"
+   "url": "https://www.randstad.gr/en/jobs/german-customer-service-representative-mf_thessaloniki_39007/"
   },
   {
+   "id": "randstad-german-kundenberater-home-office-37898",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-24",
@@ -1024,10 +1082,10 @@
    "setup": "Work from home",
    "source": "randstad.gr",
    "title": "Deutschsprachiger Kundenberater – Home Office (m/w)",
-   "url": "https://www.randstad.gr/en/jobs/deutschsprachige-kundenberater-mw_home-office-in-griechenland_37898/",
-   "id": "randstad-german-kundenberater-home-office-37898"
+   "url": "https://www.randstad.gr/en/jobs/deutschsprachige-kundenberater-mw_home-office-in-griechenland_37898/"
   },
   {
+   "id": "randstad-german-roadside-cs-wfh-62989",
    "active": true,
    "company": "Randstad client (roadside assistance group)",
    "firstSeen": "2026-11-22",
@@ -1043,10 +1101,10 @@
    "setup": "Work from home",
    "source": "randstad.gr",
    "title": "Σύμβουλος εξυπηρέτησης πελατών στα γερμανικά (α/γ)",
-   "url": "https://www.randstad.gr/theseis-ergasias/symvoylos-eksypiretisis-pelaton-sta-germanika_ergasia-apo-to-spiti_62989/",
-   "id": "randstad-german-roadside-cs-wfh-62989"
+   "url": "https://www.randstad.gr/theseis-ergasias/symvoylos-eksypiretisis-pelaton-sta-germanika_ergasia-apo-to-spiti_62989/"
   },
   {
+   "id": "randstad-german-travel-agent-remote",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-18",
@@ -1062,10 +1120,10 @@
    "setup": "Fully remote",
    "source": "Randstad Greece",
    "title": "German speaking travel agent",
-   "url": "https://www.randstad.gr/en/jobs/german-speaking-travel-agent-mf_remote-all-over-greece_39178/",
-   "id": "randstad-german-travel-agent-remote"
+   "url": "https://www.randstad.gr/en/jobs/german-speaking-travel-agent-mf_remote-all-over-greece_39178/"
   },
   {
+   "id": "randstad-german-travel-remote",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-18",
@@ -1081,10 +1139,10 @@
    "setup": "Fully remote",
    "source": "Randstad Greece",
    "title": "German customer service advisor – travel & tourism",
-   "url": "https://www.randstad.gr/en/jobs/german-customer-service-advisor-travel-tourism-mf_remote_38637/",
-   "id": "randstad-german-travel-remote"
+   "url": "https://www.randstad.gr/en/jobs/german-customer-service-advisor-travel-tourism-mf_remote_38637/"
   },
   {
+   "id": "randstad-german-vip-am",
    "active": true,
    "company": "Randstad client (iGaming)",
    "firstSeen": "2026-11-18",
@@ -1100,10 +1158,10 @@
    "setup": "Hybrid or fully remote",
    "source": "Randstad Greece",
    "title": "German VIP Account Manager",
-   "url": "https://www.randstad.gr/en/jobs/german-vip-account-manager-mf_remote_61473/",
-   "id": "randstad-german-vip-am"
+   "url": "https://www.randstad.gr/en/jobs/german-vip-account-manager-mf_remote_61473/"
   },
   {
+   "id": "randstad-multilingual-care-agent-remote-46872",
    "active": true,
    "company": "Randstad client",
    "firstSeen": "2026-11-24",
@@ -1119,10 +1177,10 @@
    "setup": "Remote or on-site at the client's offices (Thessaloniki included)",
    "source": "randstad.gr",
    "title": "Multilingual Customer Care Agent (m/f) – German accepted",
-   "url": "https://www.randstad.gr/en/jobs/multilingual-customer-care-agent-mf_remoteon-sitehybrid_46872/",
-   "id": "randstad-multilingual-care-agent-remote-46872"
+   "url": "https://www.randstad.gr/en/jobs/multilingual-customer-care-agent-mf_remoteon-sitehybrid_46872/"
   },
   {
+   "id": "randstad-qa-analyst-german-spanish-remote-39211",
    "active": true,
    "company": "Randstad client (new multinational, Greece)",
    "firstSeen": "2026-11-23",
@@ -1138,10 +1196,10 @@
    "setup": "Remote allowed if you live outside Athens",
    "source": "randstad.gr",
    "title": "Quality Assurance Analyst with German or Spanish (m/f)",
-   "url": "https://www.randstad.gr/en/jobs/quality-assurance-analyst-with-german-or-spanish-mf_athens_39211/",
-   "id": "randstad-qa-analyst-german-spanish-remote-39211"
+   "url": "https://www.randstad.gr/en/jobs/quality-assurance-analyst-with-german-or-spanish-mf_athens_39211/"
   },
   {
+   "id": "randstad-sales-training-specialist-zenith-thess-68651",
    "active": true,
    "company": "Randstad client (ZeniΘ, energy provider)",
    "firstSeen": "2026-12-04",
@@ -1157,10 +1215,10 @@
    "setup": "Not stated",
    "source": "randstad.gr",
    "title": "Sales Training Specialist",
-   "url": "https://www.randstad.gr/en/jobs/sales-training-specialist_thessaloniki_68651/",
-   "id": "randstad-sales-training-specialist-zenith-thess-68651"
+   "url": "https://www.randstad.gr/en/jobs/sales-training-specialist_thessaloniki_68651/"
   },
   {
+   "id": "randstad-team-leader-german-spanish-remote-38618",
    "active": true,
    "company": "Randstad client (multilingual contact center, stays marketplace)",
    "firstSeen": "2026-11-23",
@@ -1176,10 +1234,10 @@
    "setup": "Remote allowed if you live outside Athens",
    "source": "randstad.gr",
    "title": "Team Leader with German or Spanish (m/f)",
-   "url": "https://www.randstad.gr/en/jobs/team-leader-with-german-or-spanish-mf_athens_38618/",
-   "id": "randstad-team-leader-german-spanish-remote-38618"
+   "url": "https://www.randstad.gr/en/jobs/team-leader-with-german-or-spanish-mf_athens_38618/"
   },
   {
+   "id": "regiocom-kundenberater-banking-thess",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-19",
@@ -1195,10 +1253,10 @@
    "setup": "Office",
    "source": "cc-jobs.regiocom.com",
    "title": "Kundenberater im Bereich Banking (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/kundenberater-im-bereich-banking-mwd-1",
-   "id": "regiocom-kundenberater-banking-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/kundenberater-im-bereich-banking-mwd-1"
   },
   {
+   "id": "regiocom-kundenberater-mobilfunk-thess",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-23",
@@ -1214,10 +1272,10 @@
    "setup": "Office (home office not mentioned)",
    "source": "cc-jobs.regiocom.com",
    "title": "Kundenberater im Bereich Mobilfunk (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/kundenberater-im-bereich-mobilfunk-mwd",
-   "id": "regiocom-kundenberater-mobilfunk-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/kundenberater-im-bereich-mobilfunk-mwd"
   },
   {
+   "id": "regiocom-manager-operations",
    "active": true,
    "company": "regiocom Customer Care SE – Griechenland",
    "firstSeen": "2026-11-18",
@@ -1233,10 +1291,10 @@
    "setup": "Not stated",
    "source": "LinkedIn",
    "title": "Manager Operations in Energie (m/w/d)",
-   "url": "https://gr.linkedin.com/jobs/customer-service-manager-jobs",
-   "id": "regiocom-manager-operations"
+   "url": "https://gr.linkedin.com/jobs/customer-service-manager-jobs"
   },
   {
+   "id": "regiocom-personalentwickler-thess",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-19",
@@ -1252,10 +1310,10 @@
    "setup": "Hybrid",
    "source": "regiocom careers",
    "title": "Personalentwickler (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/personalentwickler-mwd",
-   "id": "regiocom-personalentwickler-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/personalentwickler-mwd"
   },
   {
+   "id": "regiocom-projektleiter-musikrechte-thess",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-12-02",
@@ -1271,10 +1329,10 @@
    "setup": "Not stated",
    "source": "cc-jobs.regiocom.com",
    "title": "Projektleiter Musikrechte (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/projektleiter-musikrechte-mwd",
-   "id": "regiocom-projektleiter-musikrechte-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/projektleiter-musikrechte-mwd"
   },
   {
+   "id": "regiocom-recruiter-thess",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-26",
@@ -1290,10 +1348,10 @@
    "setup": "Office",
    "source": "cc-jobs.regiocom.com",
    "title": "Recruiter (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/recruiter-mwd-3",
-   "id": "regiocom-recruiter-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/recruiter-mwd-3"
   },
   {
+   "id": "regiocom-steuerer-thess",
    "active": false,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-19",
@@ -1309,10 +1367,10 @@
    "setup": "Not stated",
    "source": "regiocom careers",
    "title": "Steuerer (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/steuerer-mwd",
-   "id": "regiocom-steuerer-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/steuerer-mwd"
   },
   {
+   "id": "regiocom-teamleiter-banking-thess",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-19",
@@ -1328,10 +1386,10 @@
    "setup": "Not stated",
    "source": "regiocom careers",
    "title": "Teamleiter im Bankensektor (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/teamleiter-im-bankensektor-mwd",
-   "id": "regiocom-teamleiter-banking-thess"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/teamleiter-im-bankensektor-mwd"
   },
   {
+   "id": "regiocom-teamleiter-mobilfunk-thess",
    "active": true,
    "company": "regiocom Customer Care",
    "firstSeen": "2026-11-22",
@@ -1347,10 +1405,10 @@
    "setup": "Not stated",
    "source": "freehire.me (regiocom)",
    "title": "Teamleiter Mobilfunk (m/w/d)",
-   "url": "https://freehire.me/jobs/teamleiter-mobilfunk-m-w-d-karriereregiocom-apenh5dt",
-   "id": "regiocom-teamleiter-mobilfunk-thess"
+   "url": "https://freehire.me/jobs/teamleiter-mobilfunk-m-w-d-karriereregiocom-apenh5dt"
   },
   {
+   "id": "regiocom-vodafone-cs-serres",
    "active": true,
    "company": "regiocom Customer Care SE",
    "firstSeen": "2026-11-19",
@@ -1366,10 +1424,10 @@
    "setup": "Office first, hybrid after onboarding",
    "source": "regiocom careers",
    "title": "Kundenservicemitarbeiter für Vodafone (m/w/d)",
-   "url": "https://cc-jobs.regiocom.com/jobs/id/kundenservicemitarbeiter-fuer-vodafone-mwd",
-   "id": "regiocom-vodafone-cs-serres"
+   "url": "https://cc-jobs.regiocom.com/jobs/id/kundenservicemitarbeiter-fuer-vodafone-mwd"
   },
   {
+   "id": "rr-gcg-german-insurance-agent-greece-remote",
    "active": true,
    "company": "Global Career Group (recruiter, for an insurance client)",
    "firstSeen": "2026-12-03",
@@ -1385,10 +1443,10 @@
    "setup": "Fully remote",
    "source": "remoterocketship.com",
    "title": "German-Speaking Customer Service Agent – Insurance Sector",
-   "url": "https://www.remoterocketship.com/publicjobs/company/global-career-group/jobs/german-speaking-customer-service-agent-insurance-sector-worldwide-remote/",
-   "id": "rr-gcg-german-insurance-agent-greece-remote"
+   "url": "https://www.remoterocketship.com/publicjobs/company/global-career-group/jobs/german-speaking-customer-service-agent-insurance-sector-worldwide-remote/"
   },
   {
+   "id": "rr-gcg-german-mercedes-agent-greece-remote",
    "active": true,
    "company": "Global Career Group (recruiter, for an automotive client)",
    "firstSeen": "2026-12-04",
@@ -1404,10 +1462,10 @@
    "setup": "Fully remote",
    "source": "remoterocketship.com",
    "title": "German-speaking Customer Service Agent – Mercedes-Benz",
-   "url": "https://www.remoterocketship.com/publicjobs/company/global-career-group/jobs/german-speaking-customer-service-agent-mercedes-benz-worldwide-remote/",
-   "id": "rr-gcg-german-mercedes-agent-greece-remote"
+   "url": "https://www.remoterocketship.com/publicjobs/company/global-career-group/jobs/german-speaking-customer-service-agent-mercedes-benz-worldwide-remote/"
   },
   {
+   "id": "rr-jobsbynordics-german-csr-greece-remote",
    "active": true,
    "company": "Jobs By Nordics (recruiter, employer not named)",
    "firstSeen": "2026-12-04",
@@ -1423,10 +1481,10 @@
    "setup": "Fully remote",
    "source": "remoterocketship.com",
    "title": "German-Speaking Customer Service Representative",
-   "url": "https://www.remoterocketship.com/publicjobs/company/jobs-by-nordics/jobs/german-speaking-customer-service-representative-greece-remote/",
-   "id": "rr-jobsbynordics-german-csr-greece-remote"
+   "url": "https://www.remoterocketship.com/publicjobs/company/jobs-by-nordics/jobs/german-speaking-customer-service-representative-greece-remote/"
   },
   {
+   "id": "rr-mwdn-customer-success-manager-greece-remote",
    "active": false,
    "company": "MWDN",
    "firstSeen": "2026-11-23",
@@ -1442,10 +1500,10 @@
    "setup": "Fully remote (independent contractor)",
    "source": "remoterocketship.com",
    "title": "Customer Success Manager",
-   "url": "https://www.remoterocketship.com/publicjobs/company/mwdn/jobs/customer-success-manager-greece-remote/",
-   "id": "rr-mwdn-customer-success-manager-greece-remote"
+   "url": "https://www.remoterocketship.com/publicjobs/company/mwdn/jobs/customer-success-manager-greece-remote/"
   },
   {
+   "id": "rr-mwdn-customer-support-manager-greece-remote",
    "active": false,
    "company": "MWDN",
    "firstSeen": "2026-11-25",
@@ -1461,10 +1519,10 @@
    "setup": "Fully remote (independent contractor)",
    "source": "remoterocketship.com",
    "title": "Customer Support Manager",
-   "url": "https://www.remoterocketship.com/publicjobs/company/mwdn/jobs/customer-support-manager-greece-remote/",
-   "id": "rr-mwdn-customer-support-manager-greece-remote"
+   "url": "https://www.remoterocketship.com/publicjobs/company/mwdn/jobs/customer-support-manager-greece-remote/"
   },
   {
+   "id": "rr-workster-german-travel-support-agent-greece-remote",
    "active": true,
    "company": "Workster (agency)",
    "firstSeen": "2026-11-25",
@@ -1480,10 +1538,10 @@
    "setup": "Fully remote",
    "source": "remoterocketship.com",
    "title": "German Travel Support Agent",
-   "url": "https://www.remoterocketship.com/publicjobs/company/workster-jobs/jobs/german-travel-support-agent-greece-remote/",
-   "id": "rr-workster-german-travel-support-agent-greece-remote"
+   "url": "https://www.remoterocketship.com/publicjobs/company/workster-jobs/jobs/german-travel-support-agent-greece-remote/"
   },
   {
+   "id": "speakit-german-team-leader",
    "active": true,
    "company": "Speakit (recruiter)",
    "firstSeen": "2026-11-18",
@@ -1499,10 +1557,10 @@
    "setup": "Unclear: ad says remote and hybrid Athens",
    "source": "speakitjobs.com",
    "title": "German – Customer Support – Team Leader",
-   "url": "https://www.speakitjobs.com/job/german-customer-support-team-leader-in-greece",
-   "id": "speakit-german-team-leader"
+   "url": "https://www.speakitjobs.com/job/german-customer-support-team-leader-in-greece"
   },
   {
+   "id": "sportsplay-office-accounting-serres",
    "active": true,
    "company": "Sports & Play",
    "firstSeen": "2026-11-19",
@@ -1518,10 +1576,10 @@
    "setup": "Office, full-time",
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραφείου (Office employee, accounting dept.)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/49c01f5e-48af-4c86-b33d-e51abfb15039/",
-   "id": "sportsplay-office-accounting-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/49c01f5e-48af-4c86-b33d-e51abfb15039/"
   },
   {
+   "id": "transcom-homeoffice-energie",
    "active": true,
    "company": "Transcom",
    "firstSeen": "2026-11-19",
@@ -1537,10 +1595,10 @@
    "setup": "Fully remote",
    "source": "careers.transcom.com",
    "title": "Home Office Kundenberater / Call Center Agent im Bereich Energiedienstleistung (w/m/d)",
-   "url": "https://careers.transcom.com/job-openings/home-office-kundenberater-call-center-agent-im-bereich-energiedienstleistung/",
-   "id": "transcom-homeoffice-energie"
+   "url": "https://careers.transcom.com/job-openings/home-office-kundenberater-call-center-agent-im-bereich-energiedienstleistung/"
   },
   {
+   "id": "vodafone-partner-soho-am-serres",
    "active": true,
    "company": "Vodafone partner",
    "firstSeen": "2026-11-19",
@@ -1556,8 +1614,7 @@
    "setup": "Not stated",
    "source": "jobfind.gr",
    "title": "SoHo Account Manager (Business Advisor)",
-   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b41e6dc6-ba97-409b-895a-9926b4dd10d5/",
-   "id": "vodafone-partner-soho-am-serres"
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b41e6dc6-ba97-409b-895a-9926b4dd10d5/"
   }
  ]
 }
