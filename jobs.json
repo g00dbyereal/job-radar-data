@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -304,6 +304,25 @@
    "source": "freehire.me",
    "title": "German Customer Support Specialist – Healthcare – Remote in Greece",
    "url": "https://freehire.me/jobs/german-customer-support-specialist-for-a-healthcare-innovation-company-remote-in-greece-foundever-na3rtv7d"
+  },
+  {
+   "id": "freehire-aethercore-german-support-remote-greece",
+   "active": true,
+   "company": "AetherCore",
+   "firstSeen": "2026-12-06",
+   "kind": "Unknown",
+   "langs": "German C1/C2, English B2+",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Fully remote from anywhere in Greece, but this is an entry-level front-line role, a step below your supervisor level, and no pay is listed. The ad also promotes relocation help, which suggests it is a high-volume hiring drive, so ask what the contract and salary are before you invest time.",
+   "payMin": null,
+   "posted": "2026-12-04",
+   "salary": "Pay not listed",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "German Customer Support – Athens, Thessaloniki, Crete, Rhodes, Piraeus (Remote from Greece)",
+   "url": "https://freehire.me/jobs/german-customer-support-athens-thessaloniki-crete-rhodes-piraeus-aethercore-ubxyiv4q"
   },
   {
    "id": "freehire-cbtalents-german-cs-tech-support-thess",
@@ -1580,7 +1599,7 @@
   },
   {
    "id": "transcom-homeoffice-energie",
-   "active": true,
+   "active": false,
    "company": "Transcom",
    "firstSeen": "2026-11-19",
    "kind": "Outsourcer",
@@ -1599,7 +1618,7 @@
   },
   {
    "id": "vodafone-partner-soho-am-serres",
-   "active": true,
+   "active": false,
    "company": "Vodafone partner",
    "firstSeen": "2026-11-19",
    "kind": "Unknown",
