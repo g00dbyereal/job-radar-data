@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -573,7 +573,7 @@
   },
   {
    "id": "jobfind-export-order-clerk-german-thess",
-   "active": true,
+   "active": false,
    "company": "Employer not named (clothing exporter)",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -608,6 +608,25 @@
    "source": "jobfind.gr",
    "title": "Export Sales Executive",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/82f9c0bb-1bba-4d56-86f1-d4556fbd1112/"
+  },
+  {
+   "id": "jobfind-extanbebe-eshop-customer-service-serres",
+   "active": true,
+   "company": "EXTAN GROUP (EXTANBEBE)",
+   "firstSeen": "2026-12-10",
+   "kind": "In-house",
+   "langs": "Greek; ERP and e-shop systems (no foreign language stated)",
+   "level": "Specialist",
+   "location": "Serres (city centre)",
+   "mode": "Serres",
+   "note": "Fixed 09:00–17:00 office hours at a baby-products company in Serres, with phone customer service plus online-order handling. It also includes some picking and goods-receiving work, and it asks for prior experience in a similar role, so you would be overqualified on the service side. Pay isn't shown, so ask before you apply.",
+   "payMin": null,
+   "posted": "2026-12-09",
+   "salary": "Pay not listed",
+   "setup": "Office, Mon–Fri",
+   "source": "jobfind.gr",
+   "title": "Θέση εργασίας – Υπάλληλος E-shop & Εξυπηρέτησης Πελατών | EXTANBEBE",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/4d7aa568-2359-4a88-a92d-8e5e5e10ea56/"
   },
   {
    "id": "jobfind-german-accountant-thess",
