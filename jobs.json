@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -192,6 +192,25 @@
    "url": "https://www.avedo.de/thessaloniki-connect/job/learning-amp-development-specialist-thessaloniki-2670417"
   },
   {
+   "id": "avedo-projektleiter-contact-center-thess",
+   "active": true,
+   "company": "Avedo Hellas",
+   "firstSeen": "2026-12-11",
+   "kind": "Outsourcer",
+   "langs": "German (fluent), English (good)",
+   "level": "Lead / Ops",
+   "location": "Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "This is a step up from team lead: you would run the whole project and the team leaders under you, so your supervisor experience at TP fits well. Avedo is a call-center outsourcer, same industry as TP, but it's in Thessaloniki and hybrid. Pay isn't listed, so ask early.",
+   "payMin": null,
+   "posted": "2026-12-10",
+   "salary": "Pay not listed (14 salaries/year, productivity bonus, private health insurance)",
+   "setup": "Hybrid",
+   "source": "jobs.avedo.de",
+   "title": "Projektleiter (m/w/d) Contact Center",
+   "url": "https://jobs.avedo.de/o/projektleiter-mwd-contact-center-the-2867183"
+  },
+  {
    "id": "conduent-ops-manager-assistant",
    "active": true,
    "company": "Conduent",
@@ -323,6 +342,25 @@
    "source": "freehire.me",
    "title": "German Customer Support – Athens, Thessaloniki, Crete, Rhodes, Piraeus (Remote from Greece)",
    "url": "https://freehire.me/jobs/german-customer-support-athens-thessaloniki-crete-rhodes-piraeus-aethercore-ubxyiv4q"
+  },
+  {
+   "id": "freehire-cbt-german-customer-support-athens-thessaloniki",
+   "active": true,
+   "company": "Cross Border Talents (recruiter, for international brands)",
+   "firstSeen": "2026-12-11",
+   "kind": "Unknown",
+   "langs": "German (native-level), English B2",
+   "level": "Agent",
+   "location": "Thessaloniki or Athens",
+   "mode": "Thessaloniki",
+   "note": "This is front-line agent work, so it would be a step down from your supervisor role, and the pay is modest. Whether you could work from home depends on which team you land in, so ask before applying.",
+   "payMin": 1300,
+   "posted": "2026-12-10",
+   "salary": "€1,300–1,400 /month",
+   "setup": "On-site at client site, or remote for selected teams",
+   "source": "freehire.me",
+   "title": "Customer Support Specialist – German (Athens / Thessaloniki)",
+   "url": "https://freehire.me/jobs/customer-support-specialist-german-athens-thessaloniki-cross-border-talents-na5a5zbn"
   },
   {
    "id": "freehire-cbtalents-german-cs-tech-support-thess",
@@ -839,7 +877,7 @@
   },
   {
    "id": "jobfind-multilingual-support-wfh",
-   "active": true,
+   "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
    "kind": "Unknown",
