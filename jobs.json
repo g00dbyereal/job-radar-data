@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "jobs": [
   {
    "id": "aca-import-office-serres",
-   "active": true,
+   "active": false,
    "company": "ACA Lighting",
    "firstSeen": "2026-11-18",
    "kind": "In-house",
@@ -22,7 +22,7 @@
   },
   {
    "id": "aca-procurement-head-serres",
-   "active": true,
+   "active": false,
    "company": "ACA Lighting Apostolidis Group",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -477,6 +477,25 @@
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2fd20717-6636-457f-a48c-0497b2ede739/"
   },
   {
+   "id": "jobfind-aca-marketing-office-serres",
+   "active": true,
+   "company": "ACA Lighting Apostolidis Group",
+   "firstSeen": "2026-12-12",
+   "kind": "In-house",
+   "langs": "Greek, English (check the ad for more)",
+   "level": "Specialist",
+   "location": "Serres Industrial Park",
+   "mode": "Serres",
+   "note": "In-house marketing job at a lighting manufacturer that sells in 36 countries, based in Serres. It asks for a university degree and marketing experience (campaigns, content, social media), so only worth it if you want to switch into marketing; your German could be a bonus with their export markets.",
+   "payMin": null,
+   "posted": "2026-12-10",
+   "salary": "Pay not listed",
+   "setup": "Office",
+   "source": "jobfind.gr",
+   "title": "Υπάλληλος για το τμήμα Marketing (Marketing employee)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/e381350f-2c86-4bb2-b0c8-4289f7f33f64/"
+  },
+  {
    "id": "jobfind-aca-procurement-office-serres",
    "active": true,
    "company": "ACA Lighting",
@@ -687,7 +706,7 @@
   },
   {
    "id": "jobfind-german-csa-remote",
-   "active": true,
+   "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
    "kind": "Unknown",
@@ -1539,6 +1558,44 @@
    "source": "regiocom careers",
    "title": "Kundenservicemitarbeiter für Vodafone (m/w/d)",
    "url": "https://cc-jobs.regiocom.com/jobs/id/kundenservicemitarbeiter-fuer-vodafone-mwd"
+  },
+  {
+   "id": "rr-ashby-midmarket-csm-german-europe-remote",
+   "active": true,
+   "company": "Ashby",
+   "firstSeen": "2026-12-12",
+   "kind": "In-house",
+   "langs": "German and English (professional fluency)",
+   "level": "Specialist",
+   "location": "Europe (remote)",
+   "mode": "Remote",
+   "note": "Software company hiring for its own product, so no call-centre shifts, and the pay range is far above agent level. It is advertised for Europe-remote, so check on their page that Greece is allowed. They want 2+ years of B2B SaaS customer success and a book of about 60 accounts, which is a stretch, but you would be good with the German-speaking customers.",
+   "payMin": 3750,
+   "posted": "2026-11-16",
+   "salary": "€45,000–105,000/year (listing estimate)",
+   "setup": "Fully remote",
+   "source": "remoterocketship.com",
+   "title": "Mid-Market Customer Success Manager, German Speaking",
+   "url": "https://www.remoterocketship.com/publicjobs/company/ashby/jobs/mid-market-customer-success-manager-german-speaking-europe-remote/"
+  },
+  {
+   "id": "rr-eurodyn-ta-analyst-german-greece-remote",
+   "active": true,
+   "company": "European Dynamics",
+   "firstSeen": "2026-12-12",
+   "kind": "In-house",
+   "langs": "English and German (fluent)",
+   "level": "Specialist",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "A real step away from call-centre work: you would recruit for an IT/e-government company (not an outsourcer), using your German and English. They ask for 1–2 years of recruitment experience and an HR/admin degree, so it is a bit of a stretch on the recruiting side, but your people-management background is a strong story. Offers flexible hours and private health cover.",
+   "payMin": null,
+   "posted": "2026-11-09",
+   "salary": "Pay not listed",
+   "setup": "Fully remote",
+   "source": "remoterocketship.com",
+   "title": "Talent Acquisition Analyst, fluent in German",
+   "url": "https://www.remoterocketship.com/publicjobs/company/eurodyn/jobs/talent-acquisition-analyst-fluent-in-german-greece-remote/"
   },
   {
    "id": "rr-gcg-german-insurance-agent-greece-remote",
