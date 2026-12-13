@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -41,7 +41,7 @@
   },
   {
    "id": "anan-reception-admin-serres",
-   "active": true,
+   "active": false,
    "company": "ΚΑΑ «ΑΝΑΝΕΩΣΗ» rehabilitation centre",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -687,7 +687,7 @@
   },
   {
    "id": "jobfind-german-accountant-thess",
-   "active": true,
+   "active": false,
    "company": "Employer not named (accounting firm with German/Austrian/Swiss clients)",
    "firstSeen": "2026-12-03",
    "kind": "In-house",
@@ -972,7 +972,7 @@
   },
   {
    "id": "jobfind-vodafone-business-advisors-adecco-serres",
-   "active": true,
+   "active": false,
    "company": "Adecco HR (for a Vodafone client)",
    "firstSeen": "2026-11-19",
    "kind": "Unknown",
@@ -1634,6 +1634,25 @@
    "source": "remoterocketship.com",
    "title": "German-speaking Customer Service Agent – Mercedes-Benz",
    "url": "https://www.remoterocketship.com/publicjobs/company/global-career-group/jobs/german-speaking-customer-service-agent-mercedes-benz-worldwide-remote/"
+  },
+  {
+   "id": "rr-heycontactheroes-quality-manager-eu-remote",
+   "active": true,
+   "company": "hey contact heroes GmbH",
+   "firstSeen": "2026-12-13",
+   "kind": "Outsourcer",
+   "langs": "German C1/C2, strong communication",
+   "level": "Specialist",
+   "location": "Remote, EU (live in Greece OK)",
+   "mode": "Remote",
+   "note": "Same industry as TP, but this is a step away from the phones: you'd run quality for customer service projects, coach and brief trainers and work with operations. Your supervisor experience fits well. It's a permanent contract, 100% remote from anywhere in the EU, so Greece works. Ask about pay early because it isn't listed.",
+   "payMin": null,
+   "posted": "2026-12-12",
+   "salary": "Pay not listed",
+   "setup": "Fully remote",
+   "source": "remoterocketship.com",
+   "title": "Quality Manager – Customer Service",
+   "url": "https://www.remoterocketship.com/publicjobs/company/hey-contact-heroes-de/jobs/quality-manager-customer-service-worldwide-remote/"
   },
   {
    "id": "rr-jobsbynordics-german-csr-greece-remote",
