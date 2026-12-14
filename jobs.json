@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -744,7 +744,7 @@
   },
   {
    "id": "jobfind-german-telecom-csr-thess-hybrid",
-   "active": true,
+   "active": false,
    "company": "Employer not named (multinational telecom)",
    "firstSeen": "2026-11-19",
    "kind": "Unknown",
@@ -1180,6 +1180,25 @@
    "url": "https://www.randstad.gr/en/jobs/german-customer-service-representative-mf_thessaloniki_39007/"
   },
   {
+   "id": "randstad-german-csr-thess-1500-38703",
+   "active": true,
+   "company": "Randstad client (multinational opening new Thessaloniki offices)",
+   "firstSeen": "2026-12-14",
+   "kind": "Unknown",
+   "langs": "German (native level); basic tech comfort",
+   "level": "Agent",
+   "location": "Thessaloniki (city centre)",
+   "mode": "Thessaloniki",
+   "note": "Front-line phone support for German-speaking subscribers about their connection and equipment, so it is a step down from supervising. The pay is decent at €1,500 gross x14 with monthly bonus, and hybrid kicks in after 3 months. Worth a look only if you want a calmer start in a new company.",
+   "payMin": 1500,
+   "posted": "date not shown",
+   "salary": "€1,500 gross/month x14",
+   "setup": "Office, hybrid after the first 3 months",
+   "source": "randstad.gr",
+   "title": "Εκπρόσωπος Εξυπηρέτησης Πελατών - Γερμανικά (α/γ)",
+   "url": "https://www.randstad.gr/en/jobs/ekprosopos-eksypiretisis-pelaton-germanika-ag_thessaloniki_38703/"
+  },
+  {
    "id": "randstad-german-kundenberater-home-office-37898",
    "active": true,
    "company": "Randstad client",
@@ -1539,6 +1558,25 @@
    "source": "freehire.me (regiocom)",
    "title": "Teamleiter Mobilfunk (m/w/d)",
    "url": "https://freehire.me/jobs/teamleiter-mobilfunk-m-w-d-karriereregiocom-apenh5dt"
+  },
+  {
+   "id": "regiocom-trainer-thess-sidirokastro",
+   "active": true,
+   "company": "regiocom Customer Care SE",
+   "firstSeen": "2026-12-14",
+   "kind": "Outsourcer",
+   "langs": "German C1 (written and spoken)",
+   "level": "Specialist",
+   "location": "Thessaloniki & Sidirokastro",
+   "mode": "Thessaloniki",
+   "note": "You would train and coach new colleagues and develop the existing team, which is a natural step from supervising agents and gets you off the phones. It is the same industry as TP, the ad gives no pay figure and no home-office days, so ask both early. Sidirokastro is also close to Serres.",
+   "payMin": null,
+   "posted": "2026-12-09",
+   "salary": "Pay not listed (fixed monthly salary, permanent contract from day one)",
+   "setup": "Office",
+   "source": "cc-jobs.regiocom.com",
+   "title": "Trainer (m/w/d)",
+   "url": "https://cc-jobs.regiocom.com/jobs/id/trainer-mwd-1"
   },
   {
    "id": "regiocom-vodafone-cs-serres",
