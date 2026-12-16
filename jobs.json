@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "jobs": [
   {
    "active": false,
@@ -421,6 +421,25 @@
   },
   {
    "active": true,
+   "company": "Pyramis Metallourgia S.A.",
+   "firstSeen": "2026-12-16",
+   "kind": "In-house",
+   "langs": "English (fluent, written and spoken); Greek",
+   "level": "Specialist",
+   "location": "Liti, Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "A proper in-house job with a manufacturer, no phones-all-day: you'd handle export orders, invoices and shipping paperwork and talk to customers and distributors worldwide. They want 2+ years in export sales admin and a business-type degree, so it is a bit of a switch from supervising a call center, and it is on-site in Liti (they mention free staff transport). Pay is not listed, so ask early.",
+   "payMin": null,
+   "posted": "2026-12-11",
+   "salary": "Pay not listed",
+   "setup": "Office",
+   "source": "freehire.me",
+   "title": "Export Sales Administrator (Thessaloniki, on-site)",
+   "url": "https://freehire.me/jobs/export-sales-administrator-thessaloniki-on-site-pyramis-metallourgia-s-a-6kaxizm7",
+   "id": "freehire-pyramis-export-sales-administrator-thess"
+  },
+  {
+   "active": true,
    "company": "Ignite",
    "firstSeen": "2026-11-18",
    "kind": "Unknown",
@@ -648,7 +667,7 @@
    "id": "jobfind-export-order-clerk-german-thess"
   },
   {
-   "active": true,
+   "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
    "kind": "In-house",
@@ -1009,7 +1028,7 @@
    "id": "karag-marketing-serres"
   },
   {
-   "active": true,
+   "active": false,
    "company": "Kri Kri",
    "firstSeen": "2026-11-18",
    "kind": "In-house",
@@ -1047,7 +1066,7 @@
    "id": "krikri-supply-planner-serres"
   },
   {
-   "active": true,
+   "active": false,
    "company": "Kri Kri",
    "firstSeen": "2026-11-18",
    "kind": "In-house",
