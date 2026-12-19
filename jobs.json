@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -344,6 +344,44 @@
    "url": "https://freehire.me/jobs/german-customer-support-athens-thessaloniki-crete-rhodes-piraeus-aethercore-ubxyiv4q"
   },
   {
+   "id": "freehire-apply2day-german-cs-agent-remote-greece",
+   "active": true,
+   "company": "apply2day (recruiter, for an international BPO client)",
+   "firstSeen": "2026-12-19",
+   "kind": "Outsourcer",
+   "langs": "German C1-C2, English B2-C1",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Front-line agent role through a recruiter for an outsourcer, so it's the same industry as TP and a step down from supervisor. The client isn't named and the pay isn't listed, so ask about both before applying.",
+   "payMin": null,
+   "posted": "2026-12-07",
+   "salary": "Pay not listed (monthly bonuses, meal vouchers, health care)",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "German Customer Service Agent - Remote in Greece",
+   "url": "https://freehire.me/jobs/german-customer-service-agent-remote-in-greece-apply2day-6kdt7643"
+  },
+  {
+   "id": "freehire-apply2day-german-tech-support-remote-greece",
+   "active": true,
+   "company": "apply2day (recruiter, for an international BPO client)",
+   "firstSeen": "2026-12-19",
+   "kind": "Outsourcer",
+   "langs": "German C1-C2, English B2",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Technical support for an unnamed BPO client: remote or on-site is your choice, and training is provided. It's front-line work in the same industry as TP, so it fits only if you want a technical-support move rather than a step up.",
+   "payMin": null,
+   "posted": "2026-12-07",
+   "salary": "Pay not listed (monthly bonuses, meal vouchers, health care)",
+   "setup": "Remote or on-site (your choice)",
+   "source": "freehire.me",
+   "title": "German Technical Support Agent in Greece - Remote/On-site",
+   "url": "https://freehire.me/jobs/german-technical-support-agent-in-greece-remote-on-site-apply2day-a2h577zp"
+  },
+  {
    "id": "freehire-cbt-german-customer-support-athens-thessaloniki",
    "active": true,
    "company": "Cross Border Talents (recruiter, for international brands)",
@@ -380,6 +418,25 @@
    "source": "freehire.me",
    "title": "German-Speaking Customer & Technical Support Specialist - Thessaloniki",
    "url": "https://freehire.me/jobs/german-speaking-customer-technical-support-specialist-thessaloniki-cb-talents-sp-4vev7s4u"
+  },
+  {
+   "id": "freehire-engel-volkers-sales-team-leader-thess",
+   "active": true,
+   "company": "Engel & Völkers",
+   "firstSeen": "2026-12-19",
+   "kind": "In-house",
+   "langs": "Greek and English (fluent)",
+   "level": "Lead / Ops",
+   "location": "Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "A real team-lead job in Thessaloniki at a well-known in-house brand, not a call center, and German isn't needed. You'd coach and manage a team of real-estate agents against revenue targets, so it's sales leadership rather than customer service. Real-estate experience is a plus but not required.",
+   "payMin": null,
+   "posted": "2026-12-15",
+   "salary": "Pay not listed (competitive salary + bonus, private health insurance)",
+   "setup": "Hybrid",
+   "source": "freehire.me",
+   "title": "Sales Team Leader Thessaloniki",
+   "url": "https://freehire.me/jobs/sales-team-leader-thessaloniki-engel-volkers-zpzt7hit"
   },
   {
    "id": "freehire-enterprise-csm-german-saas-remote",
@@ -535,7 +592,7 @@
   },
   {
    "id": "jobfind-aktina-sales-account-mgr-german-thess",
-   "active": true,
+   "active": false,
    "company": "AKTINA CDS Greece",
    "firstSeen": "2026-11-19",
    "kind": "In-house",
@@ -820,7 +877,7 @@
   },
   {
    "id": "jobfind-intl-client-mgmt-oraiokastro",
-   "active": true,
+   "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-11-18",
    "kind": "In-house",
