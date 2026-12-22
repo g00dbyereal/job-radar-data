@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -703,6 +703,25 @@
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραφείου Κίνησης – Τιμολόγηση & Οργάνωση Αποστολών",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/56497bac-5660-41cb-8d84-6b65567f8608/"
+  },
+  {
+   "id": "jobfind-english-publisher-sales-consultant-serres",
+   "active": true,
+   "company": "Employer not named (English-teaching publisher)",
+   "firstSeen": "2026-12-22",
+   "kind": "In-house",
+   "langs": "Greek; English is the product area (no language level stated)",
+   "level": "Specialist",
+   "location": "Serres (covers Northern Greece)",
+   "mode": "Serres",
+   "note": "This is client-facing account work (visiting language schools, presenting materials, CRM), not a desk job, so expect a lot of driving around Northern Greece and a valid driving licence. Good if you want out of call-center life and your English helps; pay isn't listed, so ask early.",
+   "payMin": null,
+   "posted": "2026-12-21",
+   "salary": "Pay not listed (competitive package, company car, laptop, annual bonus)",
+   "setup": "Field sales, Serres base, regular travel",
+   "source": "jobfind.gr",
+   "title": "Σύμβουλος Πωλήσεων – Σέρρες (Sales Consultant, English-language educational publisher)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/cec98751-dda5-4107-9baf-c7718d9dd8f6/"
   },
   {
    "id": "jobfind-export-order-clerk-german-thess",
