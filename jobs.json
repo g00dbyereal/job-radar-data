@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -98,7 +98,7 @@
   },
   {
    "id": "avedo-customer-support-sales-thess",
-   "active": true,
+   "active": false,
    "company": "Avedo Hellas",
    "firstSeen": "2026-11-19",
    "kind": "Outsourcer",
