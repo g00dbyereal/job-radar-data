@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -57,6 +57,44 @@
    "source": "jobfind.gr",
    "title": "Υπάλληλος Γραμματειακής Υποστήριξης (Admin / reception)",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/0251a1ca-7ff1-4112-b6f1-896adb5db61d/"
+  },
+  {
+   "id": "auslandsjob-customer-care-online-marketing-greece-remote",
+   "active": true,
+   "company": "Employer not named (partner companies via Auslandsjob)",
+   "firstSeen": "2026-12-24",
+   "kind": "Outsourcer",
+   "langs": "German (native); English helpful",
+   "level": "Agent",
+   "location": "Remote within Greece, or Thessaloniki / Athens / Crete office",
+   "mode": "Remote",
+   "note": "You can choose to work from home anywhere in Greece or from the Thessaloniki office. It is front-line customer support for big brands (Mercedes-Benz, Netflix, Booking.com and similar), so same industry as TP and a step down from supervisor level. The pay is decent for an agent role, but ask about shifts and whether a team-lead path exists.",
+   "payMin": 1300,
+   "posted": "date not shown",
+   "salary": "€1,300–1,450 gross/month, 14 salaries, up to 10% performance bonus",
+   "setup": "Work from home (office in Thessaloniki optional)",
+   "source": "auslandsjob.de",
+   "title": "Mitarbeiter in Kundenbetreuung und Online Marketing (m/w/d) in Griechenland (inkl. Umzugspaket)",
+   "url": "https://www.auslandsjob.de/jobs/kundenbetreuer-griechenland-gesucht/"
+  },
+  {
+   "id": "auslandsjob-german-customer-advisor-athens-remote",
+   "active": true,
+   "company": "Employer not named (for a well-known e-commerce platform)",
+   "firstSeen": "2026-12-24",
+   "kind": "Unknown",
+   "langs": "German (native), English",
+   "level": "Agent",
+   "location": "Athens hybrid, or fully remote from anywhere in Greece",
+   "mode": "Remote",
+   "note": "You can do this fully from home in Greece if your home-office setup meets their technical requirements. Shifts run 8:00–23:00 Monday to Sunday, so expect rotating hours, and the remote pay (€1,200) is lower than hybrid. It is an agent role, so only worth it as a way out of TP if the lead roles do not pan out.",
+   "payMin": 1200,
+   "posted": "date not shown",
+   "salary": "€1,200 gross/month remote (€1,300 hybrid Athens), 14 salaries, up to 10% bonus",
+   "setup": "Fully remote possible (Athens hybrid otherwise)",
+   "source": "auslandsjob.de",
+   "title": "Deutschsprachiger Customer Advisor (m/w/d) in Athen, Griechenland",
+   "url": "https://www.auslandsjob.de/jobs/customer-advisor-athen-griechenland/"
   },
   {
    "id": "auslandsjob-insurance-remote-greece",
@@ -668,7 +706,7 @@
   },
   {
    "id": "jobfind-deutschsprachige-kundenberater-thess",
-   "active": true,
+   "active": false,
    "company": "Employer not named (telecom support)",
    "firstSeen": "2026-11-19",
    "kind": "Unknown",
@@ -687,7 +725,7 @@
   },
   {
    "id": "jobfind-dispatch-invoicing-office-serres",
-   "active": true,
+   "active": false,
    "company": "Employer not named (trading & distribution company)",
    "firstSeen": "2026-11-23",
    "kind": "In-house",
