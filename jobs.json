@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -420,6 +420,25 @@
    "url": "https://freehire.me/jobs/german-technical-support-agent-in-greece-remote-on-site-apply2day-a2h577zp"
   },
   {
+   "id": "freehire-avec-german-cx-specialist-greece",
+   "active": true,
+   "company": "AVEC Human Resources Services (recruiter, for international brands)",
+   "firstSeen": "2026-12-25",
+   "kind": "Outsourcer",
+   "langs": "German (native/C1), English B2+",
+   "level": "Agent",
+   "location": "Athens or Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "Your German is the main requirement, and the ad names Thessaloniki, but only some positions are remote. The contract is 8 months (extension possible), it is agent-level and weekend shifts can happen, so ask which project you would get and whether it is remote.",
+   "payMin": 1300,
+   "posted": "2026-12-11",
+   "salary": "€1,300–1,400 gross/month + bonuses",
+   "setup": "On-site or remote, depending on the position",
+   "source": "freehire.me",
+   "title": "German-Speaking Customer Experience Specialist – Greece",
+   "url": "https://freehire.me/jobs/as-german-speaking-customer-experience-specialist-greece-avec-human-resources-services-jxxd3m7b"
+  },
+  {
    "id": "freehire-cbt-german-customer-support-athens-thessaloniki",
    "active": true,
    "company": "Cross Border Talents (recruiter, for international brands)",
@@ -646,6 +665,44 @@
    "source": "jobfind.gr",
    "title": "Υπεύθυνος / Υπεύθυνη Πωλήσεων Εξωτερικού - Sales Account Manager (Γνώση Γερμανικών)",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/a141fc01-9f79-4dfe-83fb-0425b0acd0fe/"
+  },
+  {
+   "id": "jobfind-alpha-quality-sales-team-leader-thess",
+   "active": true,
+   "company": "Alpha Quality",
+   "firstSeen": "2026-12-25",
+   "kind": "Outsourcer",
+   "langs": "Greek (not stated in the ad; Greek-language telesales/customer-service floor)",
+   "level": "Lead / Ops",
+   "location": "Thessaloniki (city centre, Venizelou)",
+   "mode": "Thessaloniki",
+   "note": "A real team-lead role in Thessaloniki, so it matches the level you have now: KPIs, coaching, daily feedback, working with Ops/Training/HR. Same industry as TP, though, and it is a sales-driven team with bonus targets, so ask how much of the job is selling versus service and what the base pay is.",
+   "payMin": null,
+   "posted": "2026-12-23",
+   "salary": "Pay not listed (\"competitive package\" + target bonus)",
+   "setup": "Office",
+   "source": "jobfind.gr",
+   "title": "Sales Team Leader – Call Center",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2de63c51-3d7f-4c29-bdb4-21dfa5a8e471/"
+  },
+  {
+   "id": "jobfind-atlas-customer-success-advisor-thess",
+   "active": true,
+   "company": "Atlas (Adecco Group) for 360 Connect / Vodafone Greece",
+   "firstSeen": "2026-12-25",
+   "kind": "Outsourcer",
+   "langs": "Greek (not stated in the ad)",
+   "level": "Agent",
+   "location": "Kalamaria, Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "Front-line telecom support, so it is a step down from supervisor work, but the ad promises fully-from-home work after the first months. Same industry as TP and it is shift-based, so ask when the remote switch happens and who decides it.",
+   "payMin": null,
+   "posted": "2026-12-23",
+   "salary": "Pay not listed (fixed salary + performance bonus)",
+   "setup": "Office first, remote possible after the first months",
+   "source": "jobfind.gr",
+   "title": "Customer Success Advisor (Θεσσαλονίκη)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2ee0b7ba-a6f1-41be-867b-9b8025982b3f/"
   },
   {
    "id": "jobfind-b2b-sales-german-wfh",
@@ -893,6 +950,25 @@
    "source": "jobfind.gr",
    "title": "Εκπρόσωπος εξυπηρέτησης πελατών στα Γερμανικά - Θεσσαλονίκη",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2db3b724-b562-4868-ac25-65299bb90d0f/"
+  },
+  {
+   "id": "jobfind-icap-telecom-cs-advisor-thess-wfh",
+   "active": true,
+   "company": "ICAP Employment Solutions (for a telecom provider)",
+   "firstSeen": "2026-12-25",
+   "kind": "Outsourcer",
+   "langs": "Greek, good spoken English",
+   "level": "Agent",
+   "location": "Foinikas, Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "Agent-level, so it is below your current level, but it offers full remote after 3 months plus equipment. The pay is not shown and the German you speak is not used here, so only worth it as a back-up.",
+   "payMin": null,
+   "posted": "2026-12-11",
+   "salary": "Pay not listed (fixed salary, uplift for experience + bonus)",
+   "setup": "Work from home (full remote after the first 3 months)",
+   "source": "jobfind.gr",
+   "title": "Σύμβουλος Εξυπηρέτησης Πελατών για Πάροχο Τηλεπικοινωνιών",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/5cfb0db7-6151-45dd-8dc2-b41da540b045/"
   },
   {
    "id": "jobfind-inside-sales-electrical-serres",
