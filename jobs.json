@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -534,6 +534,25 @@
    "url": "https://freehire.me/jobs/kundenberater-in-deutsch-remote-aus-griechenland-grun-smiles-eu3dvgkx"
   },
   {
+   "id": "freehire-nexusbal-german-customer-delight-remote-greece",
+   "active": true,
+   "company": "Nexusbal",
+   "firstSeen": "2026-12-27",
+   "kind": "Unknown",
+   "langs": "German (native/fluent), English C1",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Remote from home anywhere in Greece, but it is front-line phone support and you would work shifts that include Saturday and Sunday (Mon-Fri 10:00-18:30, weekends 11:00-19:30). Pay isn't listed and there's no lead track mentioned, so it only makes sense if you'd take a step down for full remote.",
+   "payMin": null,
+   "posted": "2026-12-08",
+   "salary": "Pay not listed",
+   "setup": "Fully remote (only from within Greece)",
+   "source": "freehire.me",
+   "title": "German Customer Delight Specialist | Remote in Greece",
+   "url": "https://freehire.me/jobs/german-customer-delight-specialist-remote-in-greece-nexusbal-e42bxfnv"
+  },
+  {
    "id": "freehire-pyramis-export-sales-administrator-thess",
    "active": true,
    "company": "Pyramis Metallourgia S.A.",
@@ -551,6 +570,25 @@
    "source": "freehire.me",
    "title": "Export Sales Administrator (Thessaloniki, on-site)",
    "url": "https://freehire.me/jobs/export-sales-administrator-thessaloniki-on-site-pyramis-metallourgia-s-a-6kaxizm7"
+  },
+  {
+   "id": "freehire-tbi-bank-sales-success-rep-thessaloniki",
+   "active": true,
+   "company": "TBI Bank",
+   "firstSeen": "2026-12-27",
+   "kind": "In-house",
+   "langs": "Greek (native), English",
+   "level": "Specialist",
+   "location": "Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "An in-house bank role, so not a call center, but it's B2B account development with client visits, sales targets and 2+ years of sales experience required. German isn't needed, so your languages wouldn't be a plus here. Worth a look only if you want to move into sales or account management.",
+   "payMin": null,
+   "posted": "2026-12-21",
+   "salary": "Pay not listed (competitive salary, bonus, company car)",
+   "setup": "Office, with regional business travel",
+   "source": "freehire.me",
+   "title": "Sales Success Representative - Thessaloniki",
+   "url": "https://freehire.me/jobs/sales-success-representative-thessaloniki-tbi-bank-gr-vukmqwmf"
   },
   {
    "id": "ignite-german-support-remote",
@@ -893,6 +931,25 @@
    "source": "jobfind.gr",
    "title": "Λογιστής / Λογίστρια – Εξυπηρέτηση Γερμανόφωνων Πελατών",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/35893855-8d59-4ded-9e9e-a04c4f1b5742/"
+  },
+  {
+   "id": "jobfind-german-cs-advisor-travel-remote-exact",
+   "active": true,
+   "company": "Employer not named (EXACT e-business solutions project)",
+   "firstSeen": "2026-12-27",
+   "kind": "Unknown",
+   "langs": "German (exceptional), English (advanced)",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "This is front-line support for a big travel/stays marketplace (rebookings, refunds), so a step down from your supervisor level, but it is genuinely remote with a monthly performance bonus. The ad is listed under Athens and mentions an Athens relocation package, so ask whether you can work from where you live in Greece and what the pay is.",
+   "payMin": null,
+   "posted": "2026-12-16",
+   "salary": "Pay not listed",
+   "setup": "Fully remote",
+   "source": "jobfind.gr",
+   "title": "German Customer Service Advisor - Travel & Tourism - Remote",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/c3e117c1-636d-469b-b130-b386286de3ab/"
   },
   {
    "id": "jobfind-german-csa-remote",
