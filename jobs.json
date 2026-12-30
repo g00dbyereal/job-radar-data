@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -532,6 +532,25 @@
    "source": "freehire.me",
    "title": "Kundenberater:in (Deutsch) – Remote aus Griechenland",
    "url": "https://freehire.me/jobs/kundenberater-in-deutsch-remote-aus-griechenland-grun-smiles-eu3dvgkx"
+  },
+  {
+   "id": "freehire-mercier-german-booking-remote-greece",
+   "active": true,
+   "company": "Mercier Consultancy Group (recruiter/BPO)",
+   "firstSeen": "2026-12-30",
+   "kind": "Outsourcer",
+   "langs": "German (native/fluent), English (professional); valid EU passport",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "This is a front-line agent job for a BPO/recruiter, so same industry as TP and a step down from your supervisor level. It is fully remote and the ad mentions two extra salaries a year, but no actual figure, so ask about pay before you spend time on it.",
+   "payMin": null,
+   "posted": "2026-12-10",
+   "salary": "Pay not listed (ad mentions a competitive monthly salary, 13th and 14th salary, monthly bonus)",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "German Speaking Customer Agent For Booking.com - Work Remote In Greece",
+   "url": "https://freehire.me/jobs/german-speaking-customer-agent-for-booking-com-work-remote-in-greece-mercier-consultancy-group-42sdit5o"
   },
   {
    "id": "freehire-nexusbal-german-customer-delight-remote-greece",
