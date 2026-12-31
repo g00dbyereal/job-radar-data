@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -439,6 +439,44 @@
    "url": "https://freehire.me/jobs/as-german-speaking-customer-experience-specialist-greece-avec-human-resources-services-jxxd3m7b"
   },
   {
+   "id": "freehire-cbt-german-banking-remote-greece",
+   "active": true,
+   "company": "Cross Border Talents (recruiter)",
+   "firstSeen": "2026-12-31",
+   "kind": "Outsourcer",
+   "langs": "Fluent German, very good English",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "A front-line banking support job through a recruiter for an outsourcer, so it's the same industry as TP and a step down from your supervisor level. It is fully remote from anywhere in Greece, but no pay figure is given, so ask about that first.",
+   "payMin": null,
+   "posted": "2026-12-27",
+   "salary": "Pay not listed (competitive monthly salary + 2 extra salaries a year, monthly performance bonus)",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "German Customer Support | Banking Sector (Remote 100% from Greece)",
+   "url": "https://freehire.me/jobs/german-customer-support-banking-sector-remote-100-from-greece-cross-border-talents-g3ebr674"
+  },
+  {
+   "id": "freehire-cbt-german-customer-advisor-wfh-travel",
+   "active": true,
+   "company": "Cross Border Talents (recruiter, travel-sector client)",
+   "firstSeen": "2026-12-31",
+   "kind": "Unknown",
+   "langs": "German C1/C2, English B2; EU citizenship or Greek residency",
+   "level": "Agent",
+   "location": "Remote, Greece (client based in Thessaloniki)",
+   "mode": "Remote",
+   "note": "Work from home on phone, email and chat for a travel-sector client, and it's a front-line role, so a step down from supervisor. No pay is listed, so ask about it, and ask whether shifts include weekends.",
+   "payMin": null,
+   "posted": "2026-12-27",
+   "salary": "Pay not listed",
+   "setup": "Work from home",
+   "source": "freehire.me",
+   "title": "German Customer Advisor in Greece | Work From Home",
+   "url": "https://freehire.me/jobs/german-customer-advisor-in-greece-work-from-home-cross-border-talents-6djo6gna"
+  },
+  {
    "id": "freehire-cbt-german-customer-support-athens-thessaloniki",
    "active": true,
    "company": "Cross Border Talents (recruiter, for international brands)",
@@ -475,6 +513,44 @@
    "source": "freehire.me",
    "title": "German-Speaking Customer & Technical Support Specialist - Thessaloniki",
    "url": "https://freehire.me/jobs/german-speaking-customer-technical-support-specialist-thessaloniki-cb-talents-sp-4vev7s4u"
+  },
+  {
+   "id": "freehire-davidkennedy-german-csr-remote-greece",
+   "active": true,
+   "company": "David Kennedy Recruitment (for a customer-experience outsourcer, premium automotive brand)",
+   "firstSeen": "2026-12-31",
+   "kind": "Outsourcer",
+   "langs": "German C1+, English B2+",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Remote with fixed office-style hours (Mon–Fri, 10:00–19:00), which is easier than rotating shifts. It's still a front-line outsourcer job, so the same industry as TP and a step down, and no pay is listed.",
+   "payMin": null,
+   "posted": "2026-12-23",
+   "salary": "Pay not listed (Easter and summer bonuses, meal allowance, health insurance)",
+   "setup": "Remote, Mon–Fri 10:00–19:00",
+   "source": "freehire.me",
+   "title": "Customer Service Representative (German)",
+   "url": "https://freehire.me/jobs/customer-service-representative-german-david-kennedy-recruitment-lkyx72pj"
+  },
+  {
+   "id": "freehire-ecoplus-german-cs-remote-greece",
+   "active": true,
+   "company": "Eco Plus Solutions AB (BPO)",
+   "firstSeen": "2026-12-31",
+   "kind": "Outsourcer",
+   "langs": "German C1/C2, English B2",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Fully remote with a stated salary, but it's an outsourcer front-line job, so the same industry as TP. The pay is lower than a supervisor role and the shifts are flexible patterns, so ask what the rota looks like.",
+   "payMin": 1200,
+   "posted": "2026-12-27",
+   "salary": "€1,200–1,400 gross/month base (14 salaries) + monthly incentives",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "German Speaking Customer Support Representative (Remote in Greece)",
+   "url": "https://freehire.me/jobs/german-speaking-customer-support-representative-remote-in-greece-eco-plus-solutions-ab-gbhulksn"
   },
   {
    "id": "freehire-engel-volkers-sales-team-leader-thess",
@@ -532,6 +608,25 @@
    "source": "freehire.me",
    "title": "Kundenberater:in (Deutsch) – Remote aus Griechenland",
    "url": "https://freehire.me/jobs/kundenberater-in-deutsch-remote-aus-griechenland-grun-smiles-eu3dvgkx"
+  },
+  {
+   "id": "freehire-hooper-german-cx-specialist-remote-greece",
+   "active": true,
+   "company": "Hooper Hires (recruiter for an outsourcer)",
+   "firstSeen": "2026-12-31",
+   "kind": "Outsourcer",
+   "langs": "Native or C1 German, English B2",
+   "level": "Agent",
+   "location": "Remote, Greece",
+   "mode": "Remote",
+   "note": "Remote from anywhere in Greece with a stated salary, but it's only an 8-month contract and an agent role at an outsourcer. That's the same industry as TP and a pay and level step down, so it only makes sense as a stopgap.",
+   "payMin": 1200,
+   "posted": "2026-12-23",
+   "salary": "€1,200–1,450 gross/month + performance bonuses",
+   "setup": "Fully remote",
+   "source": "freehire.me",
+   "title": "German-Speaking Customer Experience Specialist (Remote)",
+   "url": "https://freehire.me/jobs/german-speaking-customer-experience-specialist-remote-hooper-hires-ye7c3klp"
   },
   {
    "id": "freehire-mercier-german-booking-remote-greece",
@@ -763,7 +858,7 @@
   },
   {
    "id": "jobfind-b2b-sales-german-wfh",
-   "active": true,
+   "active": false,
    "company": "Employer not named (agency for a German IT-services company)",
    "firstSeen": "2026-11-19",
    "kind": "Unknown",
@@ -991,7 +1086,7 @@
   },
   {
    "id": "jobfind-german-customer-service-wfh-1100",
-   "active": true,
+   "active": false,
    "company": "Employer not named",
    "firstSeen": "2026-12-03",
    "kind": "Unknown",
@@ -1409,7 +1504,7 @@
   },
   {
    "id": "randstad-german-content-moderator-thess",
-   "active": true,
+   "active": false,
    "company": "Randstad client",
    "firstSeen": "2026-11-19",
    "kind": "Unknown",
@@ -1523,7 +1618,7 @@
   },
   {
    "id": "randstad-german-roadside-cs-wfh-62989",
-   "active": true,
+   "active": false,
    "company": "Randstad client (roadside assistance group)",
    "firstSeen": "2026-11-22",
    "kind": "Outsourcer",
@@ -1637,7 +1732,7 @@
   },
   {
    "id": "randstad-sales-training-specialist-zenith-thess-68651",
-   "active": true,
+   "active": false,
    "company": "Randstad client (ZeniΘ, energy provider)",
    "firstSeen": "2026-12-04",
    "kind": "In-house",
@@ -1656,7 +1751,7 @@
   },
   {
    "id": "randstad-team-leader-german-spanish-remote-38618",
-   "active": true,
+   "active": false,
    "company": "Randstad client (multilingual contact center, stays marketplace)",
    "firstSeen": "2026-11-23",
    "kind": "Outsourcer",
