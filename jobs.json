@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "id": "aca-import-office-serres",
@@ -838,6 +838,44 @@
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/2de63c51-3d7f-4c29-bdb4-21dfa5a8e471/"
   },
   {
+   "id": "jobfind-ar-con-hr-procurement-assistant-thess",
+   "active": true,
+   "company": "AR-CON HELLAS ABEE",
+   "firstSeen": "2027-01-01",
+   "kind": "In-house",
+   "langs": "Greek, excellent English",
+   "level": "Specialist",
+   "location": "Thessaloniki",
+   "mode": "Thessaloniki",
+   "note": "An in-house office job at a shop-equipment manufacturer, mixing HR tasks (hiring, onboarding) with orders and shipments, so a real change from phones. Honest stretch: they want a business degree plus experience with imports, Incoterms and customs paperwork, and the pay isn't listed.",
+   "payMin": null,
+   "posted": "2026-12-18",
+   "salary": "Pay not listed",
+   "setup": "Office",
+   "source": "jobfind.gr",
+   "title": "Βοηθός Υπευθύνου HR και Προμηθειών (Assistant HR & Procurement Manager)",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/be1ecbd5-9fc3-4a2d-b0f3-f4be9b5579e3/"
+  },
+  {
+   "id": "jobfind-architecture-office-studio-ops-manager-thess",
+   "active": true,
+   "company": "Architecture firm (employer not named)",
+   "firstSeen": "2027-01-01",
+   "kind": "In-house",
+   "langs": "Greek, excellent English",
+   "level": "Lead / Ops",
+   "location": "Thessaloniki (or Athens)",
+   "mode": "Thessaloniki",
+   "note": "A coordinating/operations role at an architecture firm: you'd keep projects, team workloads and two offices running smoothly, with no phone queues and a stated pay that beats most call-center leads. Honest stretch: they ask for a degree and 6+ years in project/office/operations management, and the base is Thessaloniki OR Athens, so ask to be placed in Thessaloniki.",
+   "payMin": 1830,
+   "posted": "2026-12-21",
+   "salary": "€1,830–2,330 gross/month (14 salaries)",
+   "setup": "Office, full-time on-site",
+   "source": "jobfind.gr",
+   "title": "Office & Studio Operations Manager",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/34917536-1465-4089-8ed4-6998971eebb4/"
+  },
+  {
    "id": "jobfind-atlas-customer-success-advisor-thess",
    "active": true,
    "company": "Atlas (Adecco Group) for 360 Connect / Vodafone Greece",
@@ -1368,6 +1406,25 @@
    "source": "jobfind.gr",
    "title": "Στελέχη Τηλεφωνικού Κέντρου Υποστήριξης Τεχνικών Έργων (Operational Call Center)",
    "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/b57d5528-6f84-416b-80a2-4174faecd5cc/"
+  },
+  {
+   "id": "jobfind-serraiki-zymi-office-pylon-serres",
+   "active": true,
+   "company": "Σερραϊκή Ζύμη",
+   "firstSeen": "2027-01-01",
+   "kind": "In-house",
+   "langs": "Greek",
+   "level": "Specialist",
+   "location": "Serres",
+   "mode": "Serres",
+   "note": "A steady morning office job in Serres at a local company: taking orders by phone and entering them in their system. Heads up: it's a 6-hour day so pay will likely be part-time level, and they insist on solid Pylon ERP experience.",
+   "payMin": null,
+   "posted": "2026-12-31",
+   "salary": "Pay not listed",
+   "setup": "Office, Mon–Fri, 09:00–15:00 (6-hour day)",
+   "source": "jobfind.gr",
+   "title": "Υπάλληλος γραφείου με γνώσεις PYLON ERP",
+   "url": "https://www.jobfind.gr/JobAd/View/GR/Theseis_Ergasias/97f65975-b4df-4ec8-8d41-2ce97c30ab0c/"
   },
   {
    "id": "jobfind-vodafone-business-advisors-adecco-serres",
